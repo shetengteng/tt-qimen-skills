@@ -1,0 +1,91 @@
+# ==== System / Editor ====
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==== Cursor ====
+.cursor/
+
+# ==== 本地工具与交互文件（不入库）====
+prompts.txt
+userinput.py
+
+# ==== Python ====
+# 虚拟环境
+.venv/
+venv/
+env/
+.env
+
+# 字节码 / 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 测试 / 类型检查 / lint 缓存
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+.tox/
+.nox/
+.cache
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.hypothesis/
+
+# 构建产物
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+wheels/
+*.manifest
+*.spec
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ==== Node.js（research 子项目）====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.npm/
+
+# 个人项目；如需团队协作请删除此规则
+pnpm-lock.yaml
+
+# Vite / Vue
+dist/
+.vite/
+.tmp/
+src/auto-imports.d.ts
+src/components.d.ts
+
+# ==== 临时文件 / 截图 / 快照 ====
+*.log
+*.tmp
+*.tmp.png
+sprint*.png
+sprint*.jpg
+design/screenshots/
+design/snapshots/
+
+# ==== 环境变量 / Secrets ====
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets.json

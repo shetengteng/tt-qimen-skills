@@ -1,0 +1,266 @@
+[
+  {
+    "id": "bazi-001-1990-male-beijing",
+    "tag": ["common"],
+    "input": {
+      "calendar": "lunar",
+      "year": 1990,
+      "month": 4,
+      "day": 27,
+      "hour": 12,
+      "minute": 0,
+      "gender": "male"
+    }
+  },
+  {
+    "id": "bazi-002-1980-female-shanghai",
+    "tag": ["common"],
+    "input": {
+      "calendar": "solar",
+      "year": 1980,
+      "month": 8,
+      "day": 15,
+      "hour": 10,
+      "minute": 30,
+      "gender": "female"
+    }
+  },
+  {
+    "id": "bazi-003-2000-male-leap-april",
+    "tag": ["leap-month"],
+    "input": {
+      "calendar": "lunar",
+      "year": 2020,
+      "month": 4,
+      "day": 15,
+      "hour": 14,
+      "minute": 0,
+      "gender": "male"
+    }
+  },
+  {
+    "id": "bazi-004-1976-female-leap-aug",
+    "tag": ["leap-month"],
+    "input": {
+      "calendar": "solar",
+      "year": 1976,
+      "month": 9,
+      "day": 12,
+      "hour": 8,
+      "minute": 15,
+      "gender": "female"
+    }
+  },
+  {
+    "id": "bazi-005-2024-lichun-before",
+    "tag": ["solar-term-edge"],
+    "input": {
+      "calendar": "solar",
+      "year": 2024,
+      "month": 2,
+      "day": 4,
+      "hour": 16,
+      "minute": 25,
+      "gender": "male"
+    }
+  },
+  {
+    "id": "bazi-006-2024-lichun-after",
+    "tag": ["solar-term-edge"],
+    "input": {
+      "calendar": "solar",
+      "year": 2024,
+      "month": 2,
+      "day": 4,
+      "hour": 16,
+      "minute": 27,
+      "gender": "male"
+    }
+  },
+  {
+    "id": "bazi-007-zishi-late-2326",
+    "tag": ["zishi-edge"],
+    "input": {
+      "calendar": "solar",
+      "year": 2000,
+      "month": 6,
+      "day": 15,
+      "hour": 23,
+      "minute": 30,
+      "gender": "male"
+    }
+  },
+  {
+    "id": "bazi-008-zishi-early-0030",
+    "tag": ["zishi-edge"],
+    "input": {
+      "calendar": "solar",
+      "year": 2000,
+      "month": 6,
+      "day": 16,
+      "hour": 0,
+      "minute": 30,
+      "gender": "male"
+    }
+  },
+  {
+    "id": "bazi-009-1900-historic",
+    "tag": ["historic"],
+    "input": {
+      "calendar": "solar",
+      "year": 1900,
+      "month": 1,
+      "day": 1,
+      "hour": 12,
+      "minute": 0,
+      "gender": "male"
+    }
+  },
+  {
+    "id": "bazi-010-2050-future",
+    "tag": ["future"],
+    "input": {
+      "calendar": "solar",
+      "year": 2050,
+      "month": 12,
+      "day": 31,
+      "hour": 23,
+      "minute": 59,
+      "gender": "female"
+    }
+  },
+  {
+    "id": "bazi-011-urumqi-extreme-west",
+    "tag": ["geo-edge"],
+    "input": {
+      "calendar": "solar",
+      "year": 1990,
+      "month": 5,
+      "day": 20,
+      "hour": 18,
+      "minute": 0,
+      "gender": "female",
+      "longitude": 87.62,
+      "birthplace": "乌鲁木齐"
+    }
+  },
+  {
+    "id": "bazi-012-haerbin-extreme-east",
+    "tag": ["geo-edge"],
+    "input": {
+      "calendar": "solar",
+      "year": 1990,
+      "month": 5,
+      "day": 20,
+      "hour": 18,
+      "minute": 0,
+      "gender": "female",
+      "longitude": 126.65,
+      "birthplace": "哈尔滨"
+    }
+  },
+  {
+    "id": "bazi-013-female-1995-spring",
+    "tag": ["common", "female"],
+    "input": {
+      "calendar": "solar",
+      "year": 1995,
+      "month": 3,
+      "day": 21,
+      "hour": 6,
+      "minute": 0,
+      "gender": "female"
+    }
+  },
+  {
+    "id": "bazi-014-male-1965-summer",
+    "tag": ["common", "male"],
+    "input": {
+      "calendar": "lunar",
+      "year": 1965,
+      "month": 6,
+      "day": 5,
+      "hour": 16,
+      "minute": 0,
+      "gender": "male"
+    }
+  },
+  {
+    "id": "bazi-015-female-2005-autumn",
+    "tag": ["common"],
+    "input": {
+      "calendar": "solar",
+      "year": 2005,
+      "month": 10,
+      "day": 8,
+      "hour": 9,
+      "minute": 45,
+      "gender": "female"
+    }
+  },
+  {
+    "id": "bazi-016-male-2010-winter",
+    "tag": ["common"],
+    "input": {
+      "calendar": "lunar",
+      "year": 2010,
+      "month": 11,
+      "day": 22,
+      "hour": 22,
+      "minute": 0,
+      "gender": "male"
+    }
+  },
+  {
+    "id": "bazi-017-yinshi-3am",
+    "tag": ["hour-edge"],
+    "input": {
+      "calendar": "solar",
+      "year": 1985,
+      "month": 7,
+      "day": 7,
+      "hour": 3,
+      "minute": 0,
+      "gender": "male"
+    }
+  },
+  {
+    "id": "bazi-018-noon",
+    "tag": ["hour-common"],
+    "input": {
+      "calendar": "solar",
+      "year": 1985,
+      "month": 7,
+      "day": 7,
+      "hour": 12,
+      "minute": 0,
+      "gender": "male"
+    }
+  },
+  {
+    "id": "bazi-019-female-leap-year-feb29",
+    "tag": ["calendar-edge"],
+    "input": {
+      "calendar": "solar",
+      "year": 2000,
+      "month": 2,
+      "day": 29,
+      "hour": 14,
+      "minute": 0,
+      "gender": "female"
+    }
+  },
+  {
+    "id": "bazi-020-lunar-leap-2023",
+    "tag": ["leap-month"],
+    "input": {
+      "calendar": "lunar",
+      "year": 2023,
+      "month": 2,
+      "day": 15,
+      "hour": 11,
+      "minute": 0,
+      "gender": "male"
+    }
+  }
+]

@@ -1,0 +1,17 @@
+[
+  { "id": "jiemeng-001-shui",      "tag": ["common"],     "input": { "query": "水" } },
+  { "id": "jiemeng-002-she",       "tag": ["common"],     "input": { "query": "蛇" } },
+  { "id": "jiemeng-003-fei",       "tag": ["common"],     "input": { "query": "飞" } },
+  { "id": "jiemeng-004-sile",      "tag": ["common-emo"], "input": { "query": "死了" } },
+  { "id": "jiemeng-005-laohu",     "tag": ["compound"],   "input": { "query": "老虎" } },
+  { "id": "jiemeng-006-jiehun",    "tag": ["common"],     "input": { "query": "结婚" } },
+  { "id": "jiemeng-007-yaqi",      "tag": ["compound"],   "input": { "query": "牙齿" } },
+  { "id": "jiemeng-008-piao",      "tag": ["short"],      "input": { "query": "飘" } },
+  { "id": "jiemeng-009-mengjian-lao-pengyou",  "tag": ["sentence"],  "input": { "query": "梦见老朋友" } },
+  { "id": "jiemeng-010-xinche",    "tag": ["compound"],   "input": { "query": "新车" } },
+  { "id": "jiemeng-011-koutou",    "tag": ["traditional"], "input": { "query": "磕头" } },
+  { "id": "jiemeng-012-rare-char", "tag": ["rare-char"],   "input": { "query": "饕餮" } },
+  { "id": "jiemeng-013-empty",     "tag": ["edge-case"],   "input": { "query": "" } },
+  { "id": "jiemeng-014-noise",     "tag": ["edge-case"],   "input": { "query": "asdf" } },
+  { "id": "jiemeng-015-long",      "tag": ["edge-case"],   "input": { "query": "我昨天梦见在小区门口看到一只很大的金色的狮子" } }
+]

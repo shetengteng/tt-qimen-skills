@@ -1,0 +1,381 @@
+[
+  {
+    "id": "huangli-001-2026-04-30",
+    "tag": [
+      "recent"
+    ],
+    "input": {
+      "year": 2026,
+      "month": 4,
+      "day": 30
+    },
+    "expected": {
+      "solarDate": {
+        "y": 2026,
+        "m": 4,
+        "d": 30
+      },
+      "lunarDate": {
+        "year": 2026,
+        "month": 3,
+        "day": 14
+      },
+      "ganzhi": {
+        "year": "丙午",
+        "month": "壬辰",
+        "day": "甲戌"
+      },
+      "term": "谷雨",
+      "constellation": "金牛",
+      "duty": "破"
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "huangli-002-2026-01-01",
+    "tag": [
+      "new-year"
+    ],
+    "input": {
+      "year": 2026,
+      "month": 1,
+      "day": 1
+    },
+    "expected": {
+      "solarDate": {
+        "y": 2026,
+        "m": 1,
+        "d": 1
+      },
+      "lunarDate": {
+        "year": 2025,
+        "month": 11,
+        "day": 13
+      },
+      "ganzhi": {
+        "year": "乙巳",
+        "month": "戊子",
+        "day": "乙亥"
+      },
+      "term": "冬至",
+      "constellation": "摩羯",
+      "duty": "闭"
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "huangli-003-2026-02-04-lichun",
+    "tag": [
+      "solar-term"
+    ],
+    "input": {
+      "year": 2026,
+      "month": 2,
+      "day": 4
+    },
+    "expected": {
+      "solarDate": {
+        "y": 2026,
+        "m": 2,
+        "d": 4
+      },
+      "lunarDate": {
+        "year": 2026,
+        "month": 12,
+        "day": 17
+      },
+      "ganzhi": {
+        "year": "丙午",
+        "month": "庚寅",
+        "day": "己酉"
+      },
+      "term": "立春",
+      "constellation": "水瓶",
+      "duty": "危"
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "huangli-004-2025-06-21-xiazhi",
+    "tag": [
+      "solar-term"
+    ],
+    "input": {
+      "year": 2025,
+      "month": 6,
+      "day": 21
+    },
+    "expected": {
+      "solarDate": {
+        "y": 2025,
+        "m": 6,
+        "d": 21
+      },
+      "lunarDate": {
+        "year": 2025,
+        "month": 5,
+        "day": 26
+      },
+      "ganzhi": {
+        "year": "乙巳",
+        "month": "壬午",
+        "day": "辛酉"
+      },
+      "term": "夏至",
+      "constellation": "双子",
+      "duty": "平"
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "huangli-005-2025-09-23-qiufen",
+    "tag": [
+      "solar-term"
+    ],
+    "input": {
+      "year": 2025,
+      "month": 9,
+      "day": 23
+    },
+    "expected": {
+      "solarDate": {
+        "y": 2025,
+        "m": 9,
+        "d": 23
+      },
+      "lunarDate": {
+        "year": 2025,
+        "month": 8,
+        "day": 2
+      },
+      "ganzhi": {
+        "year": "乙巳",
+        "month": "乙酉",
+        "day": "乙未"
+      },
+      "term": "秋分",
+      "constellation": "天秤",
+      "duty": "开"
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "huangli-006-2025-12-22-dongzhi",
+    "tag": [
+      "solar-term"
+    ],
+    "input": {
+      "year": 2025,
+      "month": 12,
+      "day": 22
+    },
+    "expected": {
+      "solarDate": {
+        "y": 2025,
+        "m": 12,
+        "d": 22
+      },
+      "lunarDate": {
+        "year": 2025,
+        "month": 11,
+        "day": 3
+      },
+      "ganzhi": {
+        "year": "乙巳",
+        "month": "戊子",
+        "day": "乙丑"
+      },
+      "term": "冬至",
+      "constellation": "摩羯",
+      "duty": "除"
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "huangli-007-2024-leap-feb-29",
+    "tag": [
+      "calendar-edge"
+    ],
+    "input": {
+      "year": 2024,
+      "month": 2,
+      "day": 29
+    },
+    "expected": {
+      "solarDate": {
+        "y": 2024,
+        "m": 2,
+        "d": 29
+      },
+      "lunarDate": {
+        "year": 2024,
+        "month": 1,
+        "day": 20
+      },
+      "ganzhi": {
+        "year": "甲辰",
+        "month": "丙寅",
+        "day": "癸亥"
+      },
+      "term": "雨水",
+      "constellation": "双鱼",
+      "duty": "收"
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "huangli-008-2020-leap-april",
+    "tag": [
+      "leap-month"
+    ],
+    "input": {
+      "year": 2020,
+      "month": 5,
+      "day": 22
+    },
+    "expected": {
+      "solarDate": {
+        "y": 2020,
+        "m": 5,
+        "d": 22
+      },
+      "lunarDate": {
+        "year": 2020,
+        "month": 4,
+        "day": 30
+      },
+      "ganzhi": {
+        "year": "庚子",
+        "month": "辛巳",
+        "day": "乙丑"
+      },
+      "term": "小满",
+      "constellation": "双子",
+      "duty": "成"
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "huangli-009-2023-leap-second",
+    "tag": [
+      "leap-month"
+    ],
+    "input": {
+      "year": 2023,
+      "month": 3,
+      "day": 22
+    },
+    "expected": {
+      "solarDate": {
+        "y": 2023,
+        "m": 3,
+        "d": 22
+      },
+      "lunarDate": {
+        "year": 2023,
+        "month": 2,
+        "day": 1
+      },
+      "ganzhi": {
+        "year": "癸卯",
+        "month": "乙卯",
+        "day": "己卯"
+      },
+      "term": "春分",
+      "constellation": "白羊",
+      "duty": "建"
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "huangli-010-1900-historic",
+    "tag": [
+      "historic"
+    ],
+    "input": {
+      "year": 1900,
+      "month": 1,
+      "day": 1
+    },
+    "expected": {
+      "__error__": "year 1900 outside [1901, 2099]"
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "huangli-011-2050-future",
+    "tag": [
+      "future"
+    ],
+    "input": {
+      "year": 2050,
+      "month": 12,
+      "day": 31
+    },
+    "expected": {
+      "solarDate": {
+        "y": 2050,
+        "m": 12,
+        "d": 31
+      },
+      "lunarDate": {
+        "year": 2050,
+        "month": 11,
+        "day": 18
+      },
+      "ganzhi": {
+        "year": "庚午",
+        "month": "戊子",
+        "day": "乙酉"
+      },
+      "term": "冬至",
+      "constellation": "摩羯",
+      "duty": "收"
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "huangli-012-1976-leap-aug",
+    "tag": [
+      "leap-month-historic"
+    ],
+    "input": {
+      "year": 1976,
+      "month": 9,
+      "day": 12
+    },
+    "expected": {
+      "solarDate": {
+        "y": 1976,
+        "m": 9,
+        "d": 12
+      },
+      "lunarDate": {
+        "year": 1976,
+        "month": 8,
+        "day": 19
+      },
+      "ganzhi": {
+        "year": "丙辰",
+        "month": "丁酉",
+        "day": "丁卯"
+      },
+      "term": "白露",
+      "constellation": "处女",
+      "duty": "破"
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  }
+]

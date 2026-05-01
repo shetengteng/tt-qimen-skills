@@ -1,0 +1,14 @@
+[
+  { "id": "huangli-001-2026-04-30",  "tag": ["recent"],            "input": { "year": 2026, "month": 4,  "day": 30 } },
+  { "id": "huangli-002-2026-01-01",  "tag": ["new-year"],          "input": { "year": 2026, "month": 1,  "day": 1 } },
+  { "id": "huangli-003-2026-02-04-lichun", "tag": ["solar-term"],  "input": { "year": 2026, "month": 2,  "day": 4 } },
+  { "id": "huangli-004-2025-06-21-xiazhi",  "tag": ["solar-term"], "input": { "year": 2025, "month": 6,  "day": 21 } },
+  { "id": "huangli-005-2025-09-23-qiufen",  "tag": ["solar-term"], "input": { "year": 2025, "month": 9,  "day": 23 } },
+  { "id": "huangli-006-2025-12-22-dongzhi", "tag": ["solar-term"], "input": { "year": 2025, "month": 12, "day": 22 } },
+  { "id": "huangli-007-2024-leap-feb-29",   "tag": ["calendar-edge"], "input": { "year": 2024, "month": 2, "day": 29 } },
+  { "id": "huangli-008-2020-leap-april",    "tag": ["leap-month"],    "input": { "year": 2020, "month": 5, "day": 22 } },
+  { "id": "huangli-009-2023-leap-second",   "tag": ["leap-month"],    "input": { "year": 2023, "month": 3, "day": 22 } },
+  { "id": "huangli-010-1900-historic",      "tag": ["historic"],     "input": { "year": 1900, "month": 1, "day": 1 } },
+  { "id": "huangli-011-2050-future",        "tag": ["future"],       "input": { "year": 2050, "month": 12, "day": 31 } },
+  { "id": "huangli-012-1976-leap-aug",      "tag": ["leap-month-historic"], "input": { "year": 1976, "month": 9, "day": 12 } }
+]

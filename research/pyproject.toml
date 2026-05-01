@@ -1,0 +1,23 @@
+[project]
+name = "tt-qimen-research"
+version = "0.1.0"
+description = "Algorithm library accuracy evaluation for tt-qimen-skills"
+requires-python = ">=3.10"
+authors = [{ name = "tt-qimen-skills team" }]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = [
+    "-ra",
+    "--strict-markers",
+    "--tb=short",
+]
+markers = [
+    "native: 与 fixtures-native 比对",
+    "ttqimen: 与 fixtures-ttqimen 比对",
+    "slow: 跑得慢的 case（>1s）",
+]

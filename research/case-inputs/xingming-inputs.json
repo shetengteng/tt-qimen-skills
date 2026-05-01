@@ -1,0 +1,14 @@
+[
+  { "id": "xingming-001-zhang-san",      "tag": ["common-2-char"],  "input": { "fullName": "张三",     "gender": "male" } },
+  { "id": "xingming-002-li-lei",          "tag": ["common-2-char"],  "input": { "fullName": "李雷",     "gender": "male" } },
+  { "id": "xingming-003-han-meimei",      "tag": ["common-3-char"],  "input": { "fullName": "韩梅梅",   "gender": "female" } },
+  { "id": "xingming-004-wang-ermazi",     "tag": ["common-4-char"],  "input": { "fullName": "王二麻子", "gender": "male" } },
+  { "id": "xingming-005-ouyang-feng",     "tag": ["compound-surname"], "input": { "fullName": "欧阳锋", "gender": "male" } },
+  { "id": "xingming-006-zhuge-liang",     "tag": ["compound-surname"], "input": { "fullName": "诸葛亮", "gender": "male" } },
+  { "id": "xingming-007-rare-char",        "tag": ["rare-char"],       "input": { "fullName": "李龘",   "gender": "male" } },
+  { "id": "xingming-008-traditional",     "tag": ["traditional"],     "input": { "fullName": "陳建華", "gender": "male" } },
+  { "id": "xingming-009-traditional-vs-simplified", "tag": ["t-vs-s"], "input": { "fullName": "陈建华", "gender": "male" } },
+  { "id": "xingming-010-female-elegant",  "tag": ["female"],          "input": { "fullName": "林婉清", "gender": "female" } },
+  { "id": "xingming-011-strokes-coverage-1000",  "tag": ["data-check"], "input": { "checkStrokesCoverage": true } },
+  { "id": "xingming-012-numerology-81-completeness", "tag": ["data-check"], "input": { "checkNumerology81": true } }
+]

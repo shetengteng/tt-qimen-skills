@@ -1,0 +1,49 @@
+{
+  "_meta": {
+    "source": "tt-divination@2026-04-30",
+    "exportedAt": "2026-04-30T15:13:15.573Z",
+    "version": "0.1.0"
+  },
+  "data": {
+    "PARAGRAPH_1_TEMPLATE": "日主{dayMaster}（{dayMasterYinYang}{element}），生于{monthZhi}月，月令{strengthDesc}。综合四柱五行权重，日主{strength}，喜用以{favorable}为主，宜借此调候、平衡命局。",
+    "PARAGRAPH_2_TEMPLATE": "命局格局以{pattern}为主，财官印之间有{relation}。喜用神为{favorable}，忌神为{unfavorable}。日常宜亲近{favorable}属性的人事物（如颜色、方位、行业），避免{unfavorable}属性过盛带来的失衡。",
+    "STRENGTH_DESC": {
+      "极旺": "令神当令、得地有助",
+      "偏旺": "得令有气",
+      "中和": "不旺不弱",
+      "偏弱": "失令乏助",
+      "极弱": "失令、根浅气衰"
+    },
+    "PATTERN_DEFAULT": {
+      "pattern": "常规",
+      "relation": "相对均衡"
+    },
+    "ELEMENT_TIPS": {
+      "木": {
+        "color": "青/绿",
+        "dir": "东方",
+        "industry": "教育、出版、林业、纺织"
+      },
+      "火": {
+        "color": "红/紫",
+        "dir": "南方",
+        "industry": "能源、餐饮、传媒、广告"
+      },
+      "土": {
+        "color": "黄/棕",
+        "dir": "中央",
+        "industry": "房产、农业、陶瓷、咨询"
+      },
+      "金": {
+        "color": "白/金",
+        "dir": "西方",
+        "industry": "金融、机械、五金、法律"
+      },
+      "水": {
+        "color": "黑/蓝",
+        "dir": "北方",
+        "industry": "贸易、物流、水产、IT"
+      }
+    }
+  }
+}

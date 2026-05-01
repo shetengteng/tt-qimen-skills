@@ -1,0 +1,362 @@
+[
+  {
+    "id": "chenggu-001-1990-male",
+    "tag": [
+      "common"
+    ],
+    "input": {
+      "calendar": "lunar",
+      "year": 1990,
+      "month": 4,
+      "day": 27,
+      "hour": 12,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "yearGz": "庚午",
+      "monthLunar": 4,
+      "dayLunar": 27,
+      "hourBranch": "午",
+      "weights": {
+        "year": 0.9,
+        "month": 0.9,
+        "day": 0.7,
+        "hour": 1
+      },
+      "totalWeight": 3.5
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "chenggu-002-1985-female",
+    "tag": [
+      "common"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 1985,
+      "month": 9,
+      "day": 12,
+      "hour": 14,
+      "minute": 30,
+      "gender": "female"
+    },
+    "expected": {
+      "yearGz": "乙丑",
+      "monthLunar": 7,
+      "dayLunar": 28,
+      "hourBranch": "未",
+      "weights": {
+        "year": 0.9,
+        "month": 0.9,
+        "day": 0.8,
+        "hour": 0.8
+      },
+      "totalWeight": 3.4
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "chenggu-003-1976-male-leap",
+    "tag": [
+      "leap-month"
+    ],
+    "input": {
+      "calendar": "lunar",
+      "year": 1976,
+      "month": 8,
+      "day": 12,
+      "hour": 8,
+      "minute": 15,
+      "gender": "male"
+    },
+    "expected": {
+      "yearGz": "丙辰",
+      "monthLunar": 8,
+      "dayLunar": 12,
+      "hourBranch": "辰",
+      "weights": {
+        "year": 0.8,
+        "month": 1.5,
+        "day": 1.7,
+        "hour": 0.9
+      },
+      "totalWeight": 4.9
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "chenggu-004-1965-female",
+    "tag": [
+      "common"
+    ],
+    "input": {
+      "calendar": "lunar",
+      "year": 1965,
+      "month": 6,
+      "day": 5,
+      "hour": 16,
+      "minute": 0,
+      "gender": "female"
+    },
+    "expected": {
+      "yearGz": "乙巳",
+      "monthLunar": 6,
+      "dayLunar": 5,
+      "hourBranch": "申",
+      "weights": {
+        "year": 0.7,
+        "month": 1.6,
+        "day": 1.6,
+        "hour": 0.8
+      },
+      "totalWeight": 4.7
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "chenggu-005-2000-male-noon",
+    "tag": [
+      "common"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 2000,
+      "month": 6,
+      "day": 15,
+      "hour": 12,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "yearGz": "庚辰",
+      "monthLunar": 5,
+      "dayLunar": 14,
+      "hourBranch": "午",
+      "weights": {
+        "year": 1.2,
+        "month": 0.5,
+        "day": 1.7,
+        "hour": 1
+      },
+      "totalWeight": 4.4
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "chenggu-006-2024-female",
+    "tag": [
+      "recent"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 2024,
+      "month": 1,
+      "day": 15,
+      "hour": 10,
+      "minute": 0,
+      "gender": "female"
+    },
+    "expected": {
+      "yearGz": "癸卯",
+      "monthLunar": 12,
+      "dayLunar": 5,
+      "hourBranch": "巳",
+      "weights": {
+        "year": 1.2,
+        "month": 0.5,
+        "day": 1.6,
+        "hour": 1.6
+      },
+      "totalWeight": 4.9
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "chenggu-007-zishi-late",
+    "tag": [
+      "zishi-edge"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 2000,
+      "month": 6,
+      "day": 15,
+      "hour": 23,
+      "minute": 30,
+      "gender": "male"
+    },
+    "expected": {
+      "yearGz": "庚辰",
+      "monthLunar": 5,
+      "dayLunar": 14,
+      "hourBranch": "子",
+      "weights": {
+        "year": 1.2,
+        "month": 0.5,
+        "day": 1.7,
+        "hour": 1.6
+      },
+      "totalWeight": 5
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "chenggu-008-zishi-early",
+    "tag": [
+      "zishi-edge"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 2000,
+      "month": 6,
+      "day": 16,
+      "hour": 0,
+      "minute": 30,
+      "gender": "male"
+    },
+    "expected": {
+      "yearGz": "庚辰",
+      "monthLunar": 5,
+      "dayLunar": 15,
+      "hourBranch": "子",
+      "weights": {
+        "year": 1.2,
+        "month": 0.5,
+        "day": 1,
+        "hour": 1.6
+      },
+      "totalWeight": 4.3
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "chenggu-009-yinshi",
+    "tag": [
+      "hour-edge"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 1985,
+      "month": 7,
+      "day": 7,
+      "hour": 3,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "yearGz": "乙丑",
+      "monthLunar": 5,
+      "dayLunar": 20,
+      "hourBranch": "寅",
+      "weights": {
+        "year": 0.9,
+        "month": 0.5,
+        "day": 1.5,
+        "hour": 0.7
+      },
+      "totalWeight": 3.6
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "chenggu-010-1900-historic",
+    "tag": [
+      "historic"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 1900,
+      "month": 1,
+      "day": 1,
+      "hour": 12,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "yearGz": "己亥",
+      "monthLunar": 12,
+      "dayLunar": 1,
+      "hourBranch": "午",
+      "weights": {
+        "year": 0.9,
+        "month": 0.5,
+        "day": 0.5,
+        "hour": 1
+      },
+      "totalWeight": 2.9
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "chenggu-011-2050-future",
+    "tag": [
+      "future"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 2050,
+      "month": 12,
+      "day": 31,
+      "hour": 23,
+      "minute": 59,
+      "gender": "female"
+    },
+    "expected": {
+      "yearGz": "庚午",
+      "monthLunar": 11,
+      "dayLunar": 18,
+      "hourBranch": "子",
+      "weights": {
+        "year": 0.9,
+        "month": 0.9,
+        "day": 1.8,
+        "hour": 1.6
+      },
+      "totalWeight": 5.2
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "chenggu-012-2023-leap-second",
+    "tag": [
+      "leap-month"
+    ],
+    "input": {
+      "calendar": "lunar",
+      "year": 2023,
+      "month": 2,
+      "day": 15,
+      "hour": 11,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "yearGz": "癸卯",
+      "monthLunar": 2,
+      "dayLunar": 15,
+      "hourBranch": "午",
+      "weights": {
+        "year": 1.2,
+        "month": 0.7,
+        "day": 1,
+        "hour": 1
+      },
+      "totalWeight": 3.9
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  }
+]

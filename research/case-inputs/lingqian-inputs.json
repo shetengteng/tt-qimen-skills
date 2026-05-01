@@ -1,0 +1,12 @@
+[
+  { "id": "lingqian-001-seed-1",  "tag": ["seed"], "input": { "seed": 1 } },
+  { "id": "lingqian-002-seed-2",  "tag": ["seed"], "input": { "seed": 2 } },
+  { "id": "lingqian-003-seed-50", "tag": ["seed"], "input": { "seed": 50 } },
+  { "id": "lingqian-004-seed-99", "tag": ["seed"], "input": { "seed": 99 } },
+  { "id": "lingqian-005-seed-100","tag": ["seed"], "input": { "seed": 100 } },
+  { "id": "lingqian-006-seed-7",  "tag": ["seed"], "input": { "seed": 7 } },
+  { "id": "lingqian-007-seed-23", "tag": ["seed"], "input": { "seed": 23 } },
+  { "id": "lingqian-008-seed-77", "tag": ["seed"], "input": { "seed": 77 } },
+  { "id": "lingqian-009-data-completeness", "tag": ["data-check"], "input": { "checkAllData": true } },
+  { "id": "lingqian-010-uniform-distribution", "tag": ["distribution"], "input": { "samples": 1000 } }
+]

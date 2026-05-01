@@ -1,0 +1,314 @@
+[
+  {
+    "id": "liuren-001-noon-question-fortune",
+    "tag": [
+      "common"
+    ],
+    "input": {
+      "now": "2026-04-30T12:00:00+08:00",
+      "category": "fortune",
+      "question": "近期运势如何？"
+    },
+    "expected": {
+      "branches": {
+        "month": "辰",
+        "day": "戌",
+        "hour": "午"
+      },
+      "palaces": {
+        "month": "小吉",
+        "day": "速喜",
+        "hour": "速喜"
+      },
+      "finalPalace": "速喜"
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "liuren-002-evening-question-love",
+    "tag": [
+      "common"
+    ],
+    "input": {
+      "now": "2026-04-30T20:30:00+08:00",
+      "category": "love",
+      "question": "感情近期发展？"
+    },
+    "expected": {
+      "branches": {
+        "month": "辰",
+        "day": "戌",
+        "hour": "戌"
+      },
+      "palaces": {
+        "month": "小吉",
+        "day": "速喜",
+        "hour": "大安"
+      },
+      "finalPalace": "大安"
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "liuren-003-zishi-late",
+    "tag": [
+      "zishi-edge"
+    ],
+    "input": {
+      "now": "2026-06-15T23:30:00+08:00",
+      "category": "career",
+      "question": "工作进展？"
+    },
+    "expected": {
+      "branches": {
+        "month": "午",
+        "day": "申",
+        "hour": "子"
+      },
+      "palaces": {
+        "month": "大安",
+        "day": "速喜",
+        "hour": "速喜"
+      },
+      "finalPalace": "速喜"
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "liuren-004-zishi-early",
+    "tag": [
+      "zishi-edge"
+    ],
+    "input": {
+      "now": "2026-06-16T00:30:00+08:00",
+      "category": "career",
+      "question": "工作进展？"
+    },
+    "expected": {
+      "branches": {
+        "month": "午",
+        "day": "酉",
+        "hour": "子"
+      },
+      "palaces": {
+        "month": "大安",
+        "day": "赤口",
+        "hour": "赤口"
+      },
+      "finalPalace": "赤口"
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "liuren-005-lichun-edge",
+    "tag": [
+      "solar-term-edge"
+    ],
+    "input": {
+      "now": "2024-02-04T16:25:00+08:00",
+      "category": "fortune",
+      "question": "本月吉凶？"
+    },
+    "expected": {
+      "branches": {
+        "month": "丑",
+        "day": "戌",
+        "hour": "申"
+      },
+      "palaces": {
+        "month": "留连",
+        "day": "空亡",
+        "hour": "留连"
+      },
+      "finalPalace": "留连"
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "liuren-006-lichun-after",
+    "tag": [
+      "solar-term-edge"
+    ],
+    "input": {
+      "now": "2024-02-04T16:27:00+08:00",
+      "category": "fortune",
+      "question": "本月吉凶？"
+    },
+    "expected": {
+      "branches": {
+        "month": "丑",
+        "day": "戌",
+        "hour": "申"
+      },
+      "palaces": {
+        "month": "留连",
+        "day": "空亡",
+        "hour": "留连"
+      },
+      "finalPalace": "留连"
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "liuren-007-yinshi-3am",
+    "tag": [
+      "hour-edge"
+    ],
+    "input": {
+      "now": "2024-07-15T03:00:00+08:00",
+      "category": "health",
+      "question": "身体如何？"
+    },
+    "expected": {
+      "branches": {
+        "month": "未",
+        "day": "辰",
+        "hour": "寅"
+      },
+      "palaces": {
+        "month": "留连",
+        "day": "空亡",
+        "hour": "留连"
+      },
+      "finalPalace": "留连"
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "liuren-008-shenshi",
+    "tag": [
+      "common"
+    ],
+    "input": {
+      "now": "2024-09-20T16:00:00+08:00",
+      "category": "wealth",
+      "question": "财运如何？"
+    },
+    "expected": {
+      "branches": {
+        "month": "酉",
+        "day": "亥",
+        "hour": "申"
+      },
+      "palaces": {
+        "month": "赤口",
+        "day": "速喜",
+        "hour": "小吉"
+      },
+      "finalPalace": "小吉"
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "liuren-009-historic-2010",
+    "tag": [
+      "historic-no-dst"
+    ],
+    "input": {
+      "now": "2010-08-15T10:30:00+08:00",
+      "category": "study",
+      "question": "学业进展？"
+    },
+    "expected": {
+      "branches": {
+        "month": "申",
+        "day": "酉",
+        "hour": "巳"
+      },
+      "palaces": {
+        "month": "速喜",
+        "day": "空亡",
+        "hour": "小吉"
+      },
+      "finalPalace": "小吉"
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "liuren-010-future-2050",
+    "tag": [
+      "future"
+    ],
+    "input": {
+      "now": "2050-12-31T23:59:00+08:00",
+      "category": "fortune",
+      "question": "明年运程？"
+    },
+    "expected": {
+      "branches": {
+        "month": "子",
+        "day": "酉",
+        "hour": "子"
+      },
+      "palaces": {
+        "month": "大安",
+        "day": "赤口",
+        "hour": "赤口"
+      },
+      "finalPalace": "赤口"
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "liuren-011-leap-2023",
+    "tag": [
+      "leap-month-related"
+    ],
+    "input": {
+      "now": "2023-04-15T11:00:00+08:00",
+      "category": "fortune",
+      "question": "近况如何？"
+    },
+    "expected": {
+      "branches": {
+        "month": "卯",
+        "day": "卯",
+        "hour": "午"
+      },
+      "palaces": {
+        "month": "赤口",
+        "day": "大安",
+        "hour": "大安"
+      },
+      "finalPalace": "大安"
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "liuren-012-12hours-test-noon",
+    "tag": [
+      "hour-coverage"
+    ],
+    "input": {
+      "now": "2026-01-15T12:00:00+08:00",
+      "category": "fortune",
+      "question": "测试用例 12时"
+    },
+    "expected": {
+      "branches": {
+        "month": "子",
+        "day": "丑",
+        "hour": "午"
+      },
+      "palaces": {
+        "month": "大安",
+        "day": "留连",
+        "hour": "留连"
+      },
+      "finalPalace": "留连"
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  }
+]

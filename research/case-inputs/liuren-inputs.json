@@ -1,0 +1,110 @@
+[
+  {
+    "id": "liuren-001-noon-question-fortune",
+    "tag": ["common"],
+    "input": {
+      "now": "2026-04-30T12:00:00+08:00",
+      "category": "fortune",
+      "question": "近期运势如何？"
+    }
+  },
+  {
+    "id": "liuren-002-evening-question-love",
+    "tag": ["common"],
+    "input": {
+      "now": "2026-04-30T20:30:00+08:00",
+      "category": "love",
+      "question": "感情近期发展？"
+    }
+  },
+  {
+    "id": "liuren-003-zishi-late",
+    "tag": ["zishi-edge"],
+    "input": {
+      "now": "2026-06-15T23:30:00+08:00",
+      "category": "career",
+      "question": "工作进展？"
+    }
+  },
+  {
+    "id": "liuren-004-zishi-early",
+    "tag": ["zishi-edge"],
+    "input": {
+      "now": "2026-06-16T00:30:00+08:00",
+      "category": "career",
+      "question": "工作进展？"
+    }
+  },
+  {
+    "id": "liuren-005-lichun-edge",
+    "tag": ["solar-term-edge"],
+    "input": {
+      "now": "2024-02-04T16:25:00+08:00",
+      "category": "fortune",
+      "question": "本月吉凶？"
+    }
+  },
+  {
+    "id": "liuren-006-lichun-after",
+    "tag": ["solar-term-edge"],
+    "input": {
+      "now": "2024-02-04T16:27:00+08:00",
+      "category": "fortune",
+      "question": "本月吉凶？"
+    }
+  },
+  {
+    "id": "liuren-007-yinshi-3am",
+    "tag": ["hour-edge"],
+    "input": {
+      "now": "2024-07-15T03:00:00+08:00",
+      "category": "health",
+      "question": "身体如何？"
+    }
+  },
+  {
+    "id": "liuren-008-shenshi",
+    "tag": ["common"],
+    "input": {
+      "now": "2024-09-20T16:00:00+08:00",
+      "category": "wealth",
+      "question": "财运如何？"
+    }
+  },
+  {
+    "id": "liuren-009-historic-2010",
+    "tag": ["historic-no-dst"],
+    "input": {
+      "now": "2010-08-15T10:30:00+08:00",
+      "category": "study",
+      "question": "学业进展？"
+    }
+  },
+  {
+    "id": "liuren-010-future-2050",
+    "tag": ["future"],
+    "input": {
+      "now": "2050-12-31T23:59:00+08:00",
+      "category": "fortune",
+      "question": "明年运程？"
+    }
+  },
+  {
+    "id": "liuren-011-leap-2023",
+    "tag": ["leap-month-related"],
+    "input": {
+      "now": "2023-04-15T11:00:00+08:00",
+      "category": "fortune",
+      "question": "近况如何？"
+    }
+  },
+  {
+    "id": "liuren-012-12hours-test-noon",
+    "tag": ["hour-coverage"],
+    "input": {
+      "now": "2026-01-15T12:00:00+08:00",
+      "category": "fortune",
+      "question": "测试用例 12时"
+    }
+  }
+]

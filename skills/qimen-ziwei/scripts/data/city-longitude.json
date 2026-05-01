@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "source": "tt-divination@2026-04-30",
+    "exportedAt": "2026-04-30T15:13:15.573Z",
+    "version": "0.1.0"
+  },
+  "data": {
+    "beijing": 116.41,
+    "shanghai": 121.47,
+    "tianjin": 117.2,
+    "chongqing": 106.55,
+    "shijiazhuang": 114.51,
+    "taiyuan": 112.55,
+    "hohhot": 111.74,
+    "shenyang": 123.43,
+    "changchun": 125.32,
+    "harbin": 126.63,
+    "nanjing": 118.78,
+    "hangzhou": 120.15,
+    "hefei": 117.27,
+    "fuzhou": 119.3,
+    "nanchang": 115.89,
+    "jinan": 117,
+    "taipei": 121.56,
+    "zhengzhou": 113.62,
+    "wuhan": 114.3,
+    "changsha": 112.94,
+    "guangzhou": 113.26,
+    "nanning": 108.32,
+    "haikou": 110.32,
+    "chengdu": 104.06,
+    "guiyang": 106.71,
+    "kunming": 102.71,
+    "lhasa": 91.13,
+    "xian": 108.93,
+    "lanzhou": 103.83,
+    "xining": 101.78,
+    "yinchuan": 106.27,
+    "urumqi": 87.62,
+    "hongkong": 114.17,
+    "macau": 113.55
+  }
+}

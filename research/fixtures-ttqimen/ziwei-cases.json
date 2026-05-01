@@ -1,0 +1,1575 @@
+[
+  {
+    "id": "ziwei-001-male-1990-lunar",
+    "tag": [
+      "common"
+    ],
+    "input": {
+      "calendar": "lunar",
+      "year": 1990,
+      "month": 4,
+      "day": 27,
+      "hour": 12,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "soul": "巨门",
+      "body": "火星",
+      "fiveElementsClass": "土五局",
+      "palaces": [
+        {
+          "name": "田宅",
+          "heavenlyStem": "戊",
+          "earthlyBranch": "寅",
+          "majorStars": [
+            "贪狼"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "官禄",
+          "heavenlyStem": "己",
+          "earthlyBranch": "卯",
+          "majorStars": [
+            "天机",
+            "巨门"
+          ],
+          "minorStars": [
+            "天喜"
+          ]
+        },
+        {
+          "name": "仆役",
+          "heavenlyStem": "庚",
+          "earthlyBranch": "辰",
+          "majorStars": [
+            "天相",
+            "紫微"
+          ],
+          "minorStars": [
+            "文昌"
+          ]
+        },
+        {
+          "name": "迁移",
+          "heavenlyStem": "辛",
+          "earthlyBranch": "巳",
+          "majorStars": [
+            "天梁"
+          ],
+          "minorStars": [
+            "地劫",
+            "地空"
+          ]
+        },
+        {
+          "name": "疾厄",
+          "heavenlyStem": "壬",
+          "earthlyBranch": "午",
+          "majorStars": [
+            "七杀"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "财帛",
+          "heavenlyStem": "癸",
+          "earthlyBranch": "未",
+          "majorStars": [],
+          "minorStars": [
+            "右弼",
+            "天钺",
+            "左辅",
+            "火星",
+            "陀罗"
+          ]
+        },
+        {
+          "name": "子女",
+          "heavenlyStem": "甲",
+          "earthlyBranch": "申",
+          "majorStars": [
+            "廉贞"
+          ],
+          "minorStars": [
+            "天马",
+            "禄存"
+          ]
+        },
+        {
+          "name": "夫妻",
+          "heavenlyStem": "乙",
+          "earthlyBranch": "酉",
+          "majorStars": [],
+          "minorStars": [
+            "擎羊",
+            "红鸾",
+            "铃星"
+          ]
+        },
+        {
+          "name": "兄弟",
+          "heavenlyStem": "丙",
+          "earthlyBranch": "戌",
+          "majorStars": [
+            "破军"
+          ],
+          "minorStars": [
+            "文曲"
+          ]
+        },
+        {
+          "name": "命宫",
+          "heavenlyStem": "丁",
+          "earthlyBranch": "亥",
+          "majorStars": [
+            "天同"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "父母",
+          "heavenlyStem": "戊",
+          "earthlyBranch": "子",
+          "majorStars": [
+            "天府",
+            "武曲"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "福德",
+          "heavenlyStem": "己",
+          "earthlyBranch": "丑",
+          "majorStars": [
+            "太阳",
+            "太阴"
+          ],
+          "minorStars": [
+            "天魁"
+          ]
+        }
+      ]
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "ziwei-002-female-1985-solar",
+    "tag": [
+      "common"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 1985,
+      "month": 9,
+      "day": 12,
+      "hour": 14,
+      "minute": 30,
+      "gender": "female"
+    },
+    "expected": {
+      "soul": "巨门",
+      "body": "天相",
+      "fiveElementsClass": "火六局",
+      "palaces": [
+        {
+          "name": "父母",
+          "heavenlyStem": "戊",
+          "earthlyBranch": "寅",
+          "majorStars": [
+            "七杀"
+          ],
+          "minorStars": [
+            "红鸾",
+            "陀罗"
+          ]
+        },
+        {
+          "name": "福德",
+          "heavenlyStem": "己",
+          "earthlyBranch": "卯",
+          "majorStars": [
+            "天同"
+          ],
+          "minorStars": [
+            "文昌",
+            "禄存"
+          ]
+        },
+        {
+          "name": "田宅",
+          "heavenlyStem": "庚",
+          "earthlyBranch": "辰",
+          "majorStars": [
+            "武曲"
+          ],
+          "minorStars": [
+            "右弼",
+            "地空",
+            "擎羊"
+          ]
+        },
+        {
+          "name": "官禄",
+          "heavenlyStem": "辛",
+          "earthlyBranch": "巳",
+          "majorStars": [
+            "太阳"
+          ],
+          "minorStars": [
+            "铃星"
+          ]
+        },
+        {
+          "name": "仆役",
+          "heavenlyStem": "壬",
+          "earthlyBranch": "午",
+          "majorStars": [
+            "破军"
+          ],
+          "minorStars": [
+            "地劫"
+          ]
+        },
+        {
+          "name": "迁移",
+          "heavenlyStem": "癸",
+          "earthlyBranch": "未",
+          "majorStars": [
+            "天机"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "疾厄",
+          "heavenlyStem": "甲",
+          "earthlyBranch": "申",
+          "majorStars": [
+            "天府",
+            "紫微"
+          ],
+          "minorStars": [
+            "天喜",
+            "天钺"
+          ]
+        },
+        {
+          "name": "财帛",
+          "heavenlyStem": "乙",
+          "earthlyBranch": "酉",
+          "majorStars": [
+            "太阴"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "子女",
+          "heavenlyStem": "丙",
+          "earthlyBranch": "戌",
+          "majorStars": [
+            "贪狼"
+          ],
+          "minorStars": [
+            "左辅",
+            "火星"
+          ]
+        },
+        {
+          "name": "夫妻",
+          "heavenlyStem": "丁",
+          "earthlyBranch": "亥",
+          "majorStars": [
+            "巨门"
+          ],
+          "minorStars": [
+            "天马",
+            "文曲"
+          ]
+        },
+        {
+          "name": "兄弟",
+          "heavenlyStem": "戊",
+          "earthlyBranch": "子",
+          "majorStars": [
+            "天相",
+            "廉贞"
+          ],
+          "minorStars": [
+            "天魁"
+          ]
+        },
+        {
+          "name": "命宫",
+          "heavenlyStem": "己",
+          "earthlyBranch": "丑",
+          "majorStars": [
+            "天梁"
+          ],
+          "minorStars": []
+        }
+      ]
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "ziwei-003-male-leap-2020",
+    "tag": [
+      "leap-month"
+    ],
+    "input": {
+      "calendar": "lunar",
+      "year": 2020,
+      "month": 4,
+      "day": 15,
+      "hour": 16,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "soul": "文曲",
+      "body": "火星",
+      "fiveElementsClass": "水二局",
+      "palaces": [
+        {
+          "name": "仆役",
+          "heavenlyStem": "戊",
+          "earthlyBranch": "寅",
+          "majorStars": [
+            "七杀"
+          ],
+          "minorStars": [
+            "天马",
+            "文昌"
+          ]
+        },
+        {
+          "name": "迁移",
+          "heavenlyStem": "己",
+          "earthlyBranch": "卯",
+          "majorStars": [
+            "天同"
+          ],
+          "minorStars": [
+            "地空",
+            "红鸾"
+          ]
+        },
+        {
+          "name": "疾厄",
+          "heavenlyStem": "庚",
+          "earthlyBranch": "辰",
+          "majorStars": [
+            "武曲"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "财帛",
+          "heavenlyStem": "辛",
+          "earthlyBranch": "巳",
+          "majorStars": [
+            "太阳"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "子女",
+          "heavenlyStem": "壬",
+          "earthlyBranch": "午",
+          "majorStars": [
+            "破军"
+          ],
+          "minorStars": [
+            "铃星"
+          ]
+        },
+        {
+          "name": "夫妻",
+          "heavenlyStem": "癸",
+          "earthlyBranch": "未",
+          "majorStars": [
+            "天机"
+          ],
+          "minorStars": [
+            "右弼",
+            "地劫",
+            "天钺",
+            "左辅",
+            "陀罗"
+          ]
+        },
+        {
+          "name": "兄弟",
+          "heavenlyStem": "甲",
+          "earthlyBranch": "申",
+          "majorStars": [
+            "天府",
+            "紫微"
+          ],
+          "minorStars": [
+            "禄存"
+          ]
+        },
+        {
+          "name": "命宫",
+          "heavenlyStem": "乙",
+          "earthlyBranch": "酉",
+          "majorStars": [
+            "太阴"
+          ],
+          "minorStars": [
+            "天喜",
+            "擎羊"
+          ]
+        },
+        {
+          "name": "父母",
+          "heavenlyStem": "丙",
+          "earthlyBranch": "戌",
+          "majorStars": [
+            "贪狼"
+          ],
+          "minorStars": [
+            "火星"
+          ]
+        },
+        {
+          "name": "福德",
+          "heavenlyStem": "丁",
+          "earthlyBranch": "亥",
+          "majorStars": [
+            "巨门"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "田宅",
+          "heavenlyStem": "戊",
+          "earthlyBranch": "子",
+          "majorStars": [
+            "天相",
+            "廉贞"
+          ],
+          "minorStars": [
+            "文曲"
+          ]
+        },
+        {
+          "name": "官禄",
+          "heavenlyStem": "己",
+          "earthlyBranch": "丑",
+          "majorStars": [
+            "天梁"
+          ],
+          "minorStars": [
+            "天魁"
+          ]
+        }
+      ]
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "ziwei-004-female-leap-2023",
+    "tag": [
+      "leap-month"
+    ],
+    "input": {
+      "calendar": "lunar",
+      "year": 2023,
+      "month": 2,
+      "day": 10,
+      "hour": 8,
+      "minute": 0,
+      "gender": "female"
+    },
+    "expected": {
+      "soul": "巨门",
+      "body": "天同",
+      "fiveElementsClass": "水二局",
+      "palaces": [
+        {
+          "name": "田宅",
+          "heavenlyStem": "甲",
+          "earthlyBranch": "寅",
+          "majorStars": [
+            "天相",
+            "武曲"
+          ],
+          "minorStars": [
+            "铃星"
+          ]
+        },
+        {
+          "name": "官禄",
+          "heavenlyStem": "乙",
+          "earthlyBranch": "卯",
+          "majorStars": [
+            "天梁",
+            "太阳"
+          ],
+          "minorStars": [
+            "地劫",
+            "天魁"
+          ]
+        },
+        {
+          "name": "仆役",
+          "heavenlyStem": "丙",
+          "earthlyBranch": "辰",
+          "majorStars": [
+            "七杀"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "迁移",
+          "heavenlyStem": "丁",
+          "earthlyBranch": "巳",
+          "majorStars": [
+            "天机"
+          ],
+          "minorStars": [
+            "天钺",
+            "天马",
+            "左辅"
+          ]
+        },
+        {
+          "name": "疾厄",
+          "heavenlyStem": "戊",
+          "earthlyBranch": "午",
+          "majorStars": [
+            "紫微"
+          ],
+          "minorStars": [
+            "天喜",
+            "文昌"
+          ]
+        },
+        {
+          "name": "财帛",
+          "heavenlyStem": "己",
+          "earthlyBranch": "未",
+          "majorStars": [],
+          "minorStars": [
+            "地空"
+          ]
+        },
+        {
+          "name": "子女",
+          "heavenlyStem": "庚",
+          "earthlyBranch": "申",
+          "majorStars": [
+            "破军"
+          ],
+          "minorStars": [
+            "文曲"
+          ]
+        },
+        {
+          "name": "夫妻",
+          "heavenlyStem": "辛",
+          "earthlyBranch": "酉",
+          "majorStars": [],
+          "minorStars": [
+            "右弼"
+          ]
+        },
+        {
+          "name": "兄弟",
+          "heavenlyStem": "壬",
+          "earthlyBranch": "戌",
+          "majorStars": [
+            "天府",
+            "廉贞"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "命宫",
+          "heavenlyStem": "癸",
+          "earthlyBranch": "亥",
+          "majorStars": [
+            "太阴"
+          ],
+          "minorStars": [
+            "陀罗"
+          ]
+        },
+        {
+          "name": "父母",
+          "heavenlyStem": "甲",
+          "earthlyBranch": "子",
+          "majorStars": [
+            "贪狼"
+          ],
+          "minorStars": [
+            "禄存",
+            "红鸾"
+          ]
+        },
+        {
+          "name": "福德",
+          "heavenlyStem": "乙",
+          "earthlyBranch": "丑",
+          "majorStars": [
+            "天同",
+            "巨门"
+          ],
+          "minorStars": [
+            "擎羊",
+            "火星"
+          ]
+        }
+      ]
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "ziwei-005-male-zishi-late",
+    "tag": [
+      "zishi-edge"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 2000,
+      "month": 6,
+      "day": 15,
+      "hour": 23,
+      "minute": 30,
+      "gender": "male"
+    },
+    "expected": {
+      "soul": "破军",
+      "body": "文昌",
+      "fiveElementsClass": "木三局",
+      "palaces": [
+        {
+          "name": "财帛",
+          "heavenlyStem": "戊",
+          "earthlyBranch": "寅",
+          "majorStars": [
+            "天相",
+            "武曲"
+          ],
+          "minorStars": [
+            "天马",
+            "火星"
+          ]
+        },
+        {
+          "name": "子女",
+          "heavenlyStem": "己",
+          "earthlyBranch": "卯",
+          "majorStars": [
+            "天梁",
+            "太阳"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "夫妻",
+          "heavenlyStem": "庚",
+          "earthlyBranch": "辰",
+          "majorStars": [
+            "七杀"
+          ],
+          "minorStars": [
+            "文曲"
+          ]
+        },
+        {
+          "name": "兄弟",
+          "heavenlyStem": "辛",
+          "earthlyBranch": "巳",
+          "majorStars": [
+            "天机"
+          ],
+          "minorStars": [
+            "天喜"
+          ]
+        },
+        {
+          "name": "命宫",
+          "heavenlyStem": "壬",
+          "earthlyBranch": "午",
+          "majorStars": [
+            "紫微"
+          ],
+          "minorStars": [
+            "右弼"
+          ]
+        },
+        {
+          "name": "父母",
+          "heavenlyStem": "癸",
+          "earthlyBranch": "未",
+          "majorStars": [],
+          "minorStars": [
+            "天钺",
+            "陀罗"
+          ]
+        },
+        {
+          "name": "福德",
+          "heavenlyStem": "甲",
+          "earthlyBranch": "申",
+          "majorStars": [
+            "破军"
+          ],
+          "minorStars": [
+            "左辅",
+            "禄存"
+          ]
+        },
+        {
+          "name": "田宅",
+          "heavenlyStem": "乙",
+          "earthlyBranch": "酉",
+          "majorStars": [],
+          "minorStars": [
+            "擎羊"
+          ]
+        },
+        {
+          "name": "官禄",
+          "heavenlyStem": "丙",
+          "earthlyBranch": "戌",
+          "majorStars": [
+            "天府",
+            "廉贞"
+          ],
+          "minorStars": [
+            "文昌",
+            "铃星"
+          ]
+        },
+        {
+          "name": "仆役",
+          "heavenlyStem": "丁",
+          "earthlyBranch": "亥",
+          "majorStars": [
+            "太阴"
+          ],
+          "minorStars": [
+            "地劫",
+            "地空",
+            "红鸾"
+          ]
+        },
+        {
+          "name": "迁移",
+          "heavenlyStem": "戊",
+          "earthlyBranch": "子",
+          "majorStars": [
+            "贪狼"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "疾厄",
+          "heavenlyStem": "己",
+          "earthlyBranch": "丑",
+          "majorStars": [
+            "天同",
+            "巨门"
+          ],
+          "minorStars": [
+            "天魁"
+          ]
+        }
+      ]
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "ziwei-006-male-zishi-early",
+    "tag": [
+      "zishi-edge"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 2000,
+      "month": 6,
+      "day": 16,
+      "hour": 0,
+      "minute": 30,
+      "gender": "male"
+    },
+    "expected": {
+      "soul": "破军",
+      "body": "文昌",
+      "fiveElementsClass": "木三局",
+      "palaces": [
+        {
+          "name": "财帛",
+          "heavenlyStem": "戊",
+          "earthlyBranch": "寅",
+          "majorStars": [
+            "天相",
+            "武曲"
+          ],
+          "minorStars": [
+            "天马",
+            "火星"
+          ]
+        },
+        {
+          "name": "子女",
+          "heavenlyStem": "己",
+          "earthlyBranch": "卯",
+          "majorStars": [
+            "天梁",
+            "太阳"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "夫妻",
+          "heavenlyStem": "庚",
+          "earthlyBranch": "辰",
+          "majorStars": [
+            "七杀"
+          ],
+          "minorStars": [
+            "文曲"
+          ]
+        },
+        {
+          "name": "兄弟",
+          "heavenlyStem": "辛",
+          "earthlyBranch": "巳",
+          "majorStars": [
+            "天机"
+          ],
+          "minorStars": [
+            "天喜"
+          ]
+        },
+        {
+          "name": "命宫",
+          "heavenlyStem": "壬",
+          "earthlyBranch": "午",
+          "majorStars": [
+            "紫微"
+          ],
+          "minorStars": [
+            "右弼"
+          ]
+        },
+        {
+          "name": "父母",
+          "heavenlyStem": "癸",
+          "earthlyBranch": "未",
+          "majorStars": [],
+          "minorStars": [
+            "天钺",
+            "陀罗"
+          ]
+        },
+        {
+          "name": "福德",
+          "heavenlyStem": "甲",
+          "earthlyBranch": "申",
+          "majorStars": [
+            "破军"
+          ],
+          "minorStars": [
+            "左辅",
+            "禄存"
+          ]
+        },
+        {
+          "name": "田宅",
+          "heavenlyStem": "乙",
+          "earthlyBranch": "酉",
+          "majorStars": [],
+          "minorStars": [
+            "擎羊"
+          ]
+        },
+        {
+          "name": "官禄",
+          "heavenlyStem": "丙",
+          "earthlyBranch": "戌",
+          "majorStars": [
+            "天府",
+            "廉贞"
+          ],
+          "minorStars": [
+            "文昌",
+            "铃星"
+          ]
+        },
+        {
+          "name": "仆役",
+          "heavenlyStem": "丁",
+          "earthlyBranch": "亥",
+          "majorStars": [
+            "太阴"
+          ],
+          "minorStars": [
+            "地劫",
+            "地空",
+            "红鸾"
+          ]
+        },
+        {
+          "name": "迁移",
+          "heavenlyStem": "戊",
+          "earthlyBranch": "子",
+          "majorStars": [
+            "贪狼"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "疾厄",
+          "heavenlyStem": "己",
+          "earthlyBranch": "丑",
+          "majorStars": [
+            "天同",
+            "巨门"
+          ],
+          "minorStars": [
+            "天魁"
+          ]
+        }
+      ]
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "ziwei-007-female-1976-historic",
+    "tag": [
+      "historic"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 1976,
+      "month": 7,
+      "day": 28,
+      "hour": 3,
+      "minute": 42,
+      "gender": "female"
+    },
+    "expected": {
+      "soul": "破军",
+      "body": "文昌",
+      "fiveElementsClass": "金四局",
+      "palaces": [
+        {
+          "name": "财帛",
+          "heavenlyStem": "庚",
+          "earthlyBranch": "寅",
+          "majorStars": [
+            "贪狼"
+          ],
+          "minorStars": [
+            "天马"
+          ]
+        },
+        {
+          "name": "子女",
+          "heavenlyStem": "辛",
+          "earthlyBranch": "卯",
+          "majorStars": [
+            "天机",
+            "巨门"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "夫妻",
+          "heavenlyStem": "壬",
+          "earthlyBranch": "辰",
+          "majorStars": [
+            "天相",
+            "紫微"
+          ],
+          "minorStars": [
+            "右弼",
+            "火星",
+            "陀罗"
+          ]
+        },
+        {
+          "name": "兄弟",
+          "heavenlyStem": "癸",
+          "earthlyBranch": "巳",
+          "majorStars": [
+            "天梁"
+          ],
+          "minorStars": [
+            "天喜",
+            "禄存"
+          ]
+        },
+        {
+          "name": "命宫",
+          "heavenlyStem": "甲",
+          "earthlyBranch": "午",
+          "majorStars": [
+            "七杀"
+          ],
+          "minorStars": [
+            "擎羊",
+            "文曲"
+          ]
+        },
+        {
+          "name": "父母",
+          "heavenlyStem": "乙",
+          "earthlyBranch": "未",
+          "majorStars": [],
+          "minorStars": []
+        },
+        {
+          "name": "福德",
+          "heavenlyStem": "丙",
+          "earthlyBranch": "申",
+          "majorStars": [
+            "廉贞"
+          ],
+          "minorStars": [
+            "文昌"
+          ]
+        },
+        {
+          "name": "田宅",
+          "heavenlyStem": "丁",
+          "earthlyBranch": "酉",
+          "majorStars": [],
+          "minorStars": [
+            "地空",
+            "天钺"
+          ]
+        },
+        {
+          "name": "官禄",
+          "heavenlyStem": "戊",
+          "earthlyBranch": "戌",
+          "majorStars": [
+            "破军"
+          ],
+          "minorStars": [
+            "左辅"
+          ]
+        },
+        {
+          "name": "仆役",
+          "heavenlyStem": "己",
+          "earthlyBranch": "亥",
+          "majorStars": [
+            "天同"
+          ],
+          "minorStars": [
+            "天魁",
+            "红鸾"
+          ]
+        },
+        {
+          "name": "迁移",
+          "heavenlyStem": "庚",
+          "earthlyBranch": "子",
+          "majorStars": [
+            "天府",
+            "武曲"
+          ],
+          "minorStars": [
+            "铃星"
+          ]
+        },
+        {
+          "name": "疾厄",
+          "heavenlyStem": "辛",
+          "earthlyBranch": "丑",
+          "majorStars": [
+            "太阳",
+            "太阴"
+          ],
+          "minorStars": [
+            "地劫"
+          ]
+        }
+      ]
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "ziwei-008-male-2024-recent",
+    "tag": [
+      "recent"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 2024,
+      "month": 1,
+      "day": 15,
+      "hour": 10,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "soul": "廉贞",
+      "body": "天同",
+      "fiveElementsClass": "木三局",
+      "palaces": [
+        {
+          "name": "迁移",
+          "heavenlyStem": "甲",
+          "earthlyBranch": "寅",
+          "majorStars": [
+            "天府",
+            "紫微"
+          ],
+          "minorStars": [
+            "火星"
+          ]
+        },
+        {
+          "name": "疾厄",
+          "heavenlyStem": "乙",
+          "earthlyBranch": "卯",
+          "majorStars": [
+            "太阴"
+          ],
+          "minorStars": [
+            "天魁",
+            "左辅",
+            "铃星"
+          ]
+        },
+        {
+          "name": "财帛",
+          "heavenlyStem": "丙",
+          "earthlyBranch": "辰",
+          "majorStars": [
+            "贪狼"
+          ],
+          "minorStars": [
+            "地劫"
+          ]
+        },
+        {
+          "name": "子女",
+          "heavenlyStem": "丁",
+          "earthlyBranch": "巳",
+          "majorStars": [
+            "巨门"
+          ],
+          "minorStars": [
+            "天钺",
+            "天马",
+            "文昌"
+          ]
+        },
+        {
+          "name": "夫妻",
+          "heavenlyStem": "戊",
+          "earthlyBranch": "午",
+          "majorStars": [
+            "天相",
+            "廉贞"
+          ],
+          "minorStars": [
+            "地空",
+            "天喜"
+          ]
+        },
+        {
+          "name": "兄弟",
+          "heavenlyStem": "己",
+          "earthlyBranch": "未",
+          "majorStars": [
+            "天梁"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "命宫",
+          "heavenlyStem": "庚",
+          "earthlyBranch": "申",
+          "majorStars": [
+            "七杀"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "父母",
+          "heavenlyStem": "辛",
+          "earthlyBranch": "酉",
+          "majorStars": [
+            "天同"
+          ],
+          "minorStars": [
+            "文曲"
+          ]
+        },
+        {
+          "name": "福德",
+          "heavenlyStem": "壬",
+          "earthlyBranch": "戌",
+          "majorStars": [
+            "武曲"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "田宅",
+          "heavenlyStem": "癸",
+          "earthlyBranch": "亥",
+          "majorStars": [
+            "太阳"
+          ],
+          "minorStars": [
+            "右弼",
+            "陀罗"
+          ]
+        },
+        {
+          "name": "官禄",
+          "heavenlyStem": "甲",
+          "earthlyBranch": "子",
+          "majorStars": [
+            "破军"
+          ],
+          "minorStars": [
+            "禄存",
+            "红鸾"
+          ]
+        },
+        {
+          "name": "仆役",
+          "heavenlyStem": "乙",
+          "earthlyBranch": "丑",
+          "majorStars": [
+            "天机"
+          ],
+          "minorStars": [
+            "擎羊"
+          ]
+        }
+      ]
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "ziwei-009-female-noon",
+    "tag": [
+      "hour-common"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 1995,
+      "month": 11,
+      "day": 11,
+      "hour": 12,
+      "minute": 0,
+      "gender": "female"
+    },
+    "expected": {
+      "soul": "廉贞",
+      "body": "天机",
+      "fiveElementsClass": "金四局",
+      "palaces": [
+        {
+          "name": "夫妻",
+          "heavenlyStem": "戊",
+          "earthlyBranch": "寅",
+          "majorStars": [
+            "太阳",
+            "巨门"
+          ],
+          "minorStars": [
+            "右弼",
+            "陀罗"
+          ]
+        },
+        {
+          "name": "兄弟",
+          "heavenlyStem": "己",
+          "earthlyBranch": "卯",
+          "majorStars": [
+            "天相"
+          ],
+          "minorStars": [
+            "火星",
+            "禄存"
+          ]
+        },
+        {
+          "name": "命宫",
+          "heavenlyStem": "庚",
+          "earthlyBranch": "辰",
+          "majorStars": [
+            "天机",
+            "天梁"
+          ],
+          "minorStars": [
+            "擎羊",
+            "文昌",
+            "红鸾",
+            "铃星"
+          ]
+        },
+        {
+          "name": "父母",
+          "heavenlyStem": "辛",
+          "earthlyBranch": "巳",
+          "majorStars": [
+            "七杀",
+            "紫微"
+          ],
+          "minorStars": [
+            "地劫",
+            "地空",
+            "天马"
+          ]
+        },
+        {
+          "name": "福德",
+          "heavenlyStem": "壬",
+          "earthlyBranch": "午",
+          "majorStars": [],
+          "minorStars": []
+        },
+        {
+          "name": "田宅",
+          "heavenlyStem": "癸",
+          "earthlyBranch": "未",
+          "majorStars": [],
+          "minorStars": []
+        },
+        {
+          "name": "官禄",
+          "heavenlyStem": "甲",
+          "earthlyBranch": "申",
+          "majorStars": [],
+          "minorStars": [
+            "天钺"
+          ]
+        },
+        {
+          "name": "仆役",
+          "heavenlyStem": "乙",
+          "earthlyBranch": "酉",
+          "majorStars": [
+            "廉贞",
+            "破军"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "迁移",
+          "heavenlyStem": "丙",
+          "earthlyBranch": "戌",
+          "majorStars": [],
+          "minorStars": [
+            "天喜",
+            "文曲"
+          ]
+        },
+        {
+          "name": "疾厄",
+          "heavenlyStem": "丁",
+          "earthlyBranch": "亥",
+          "majorStars": [
+            "天府"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "财帛",
+          "heavenlyStem": "戊",
+          "earthlyBranch": "子",
+          "majorStars": [
+            "天同",
+            "太阴"
+          ],
+          "minorStars": [
+            "天魁",
+            "左辅"
+          ]
+        },
+        {
+          "name": "子女",
+          "heavenlyStem": "己",
+          "earthlyBranch": "丑",
+          "majorStars": [
+            "武曲",
+            "贪狼"
+          ],
+          "minorStars": []
+        }
+      ]
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  },
+  {
+    "id": "ziwei-010-male-shenshi",
+    "tag": [
+      "hour-shen"
+    ],
+    "input": {
+      "calendar": "lunar",
+      "year": 1968,
+      "month": 9,
+      "day": 9,
+      "hour": 16,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "soul": "禄存",
+      "body": "天梁",
+      "fiveElementsClass": "水二局",
+      "palaces": [
+        {
+          "name": "命宫",
+          "heavenlyStem": "甲",
+          "earthlyBranch": "寅",
+          "majorStars": [
+            "太阳",
+            "巨门"
+          ],
+          "minorStars": [
+            "右弼",
+            "天马",
+            "文昌"
+          ]
+        },
+        {
+          "name": "父母",
+          "heavenlyStem": "乙",
+          "earthlyBranch": "卯",
+          "majorStars": [
+            "天相"
+          ],
+          "minorStars": [
+            "地空"
+          ]
+        },
+        {
+          "name": "福德",
+          "heavenlyStem": "丙",
+          "earthlyBranch": "辰",
+          "majorStars": [
+            "天机",
+            "天梁"
+          ],
+          "minorStars": [
+            "陀罗"
+          ]
+        },
+        {
+          "name": "田宅",
+          "heavenlyStem": "丁",
+          "earthlyBranch": "巳",
+          "majorStars": [
+            "七杀",
+            "紫微"
+          ],
+          "minorStars": [
+            "禄存"
+          ]
+        },
+        {
+          "name": "官禄",
+          "heavenlyStem": "戊",
+          "earthlyBranch": "午",
+          "majorStars": [],
+          "minorStars": [
+            "擎羊",
+            "铃星"
+          ]
+        },
+        {
+          "name": "仆役",
+          "heavenlyStem": "己",
+          "earthlyBranch": "未",
+          "majorStars": [],
+          "minorStars": [
+            "地劫",
+            "天钺",
+            "红鸾"
+          ]
+        },
+        {
+          "name": "迁移",
+          "heavenlyStem": "庚",
+          "earthlyBranch": "申",
+          "majorStars": [],
+          "minorStars": []
+        },
+        {
+          "name": "疾厄",
+          "heavenlyStem": "辛",
+          "earthlyBranch": "酉",
+          "majorStars": [
+            "廉贞",
+            "破军"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "财帛",
+          "heavenlyStem": "壬",
+          "earthlyBranch": "戌",
+          "majorStars": [],
+          "minorStars": [
+            "火星"
+          ]
+        },
+        {
+          "name": "子女",
+          "heavenlyStem": "癸",
+          "earthlyBranch": "亥",
+          "majorStars": [
+            "天府"
+          ],
+          "minorStars": []
+        },
+        {
+          "name": "夫妻",
+          "heavenlyStem": "甲",
+          "earthlyBranch": "子",
+          "majorStars": [
+            "天同",
+            "太阴"
+          ],
+          "minorStars": [
+            "左辅",
+            "文曲"
+          ]
+        },
+        {
+          "name": "兄弟",
+          "heavenlyStem": "乙",
+          "earthlyBranch": "丑",
+          "majorStars": [
+            "武曲",
+            "贪狼"
+          ],
+          "minorStars": [
+            "天喜",
+            "天魁"
+          ]
+        }
+      ]
+    },
+    "source": "ttqimen@2026-04-30",
+    "exportedAt": "2026-04-30T14:43:42.020Z"
+  }
+]

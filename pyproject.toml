@@ -1,0 +1,5 @@
+[tool.pytest.ini_options]
+# 关键：用 importlib 模式让多个 test/qimen-X/ 下的同名 test 文件不冲突
+# 默认的 prepend mode 会把 test 文件名当 module name，多 skill 同名 test 文件会撞车
+addopts = "--import-mode=importlib"
+testpaths = ["test"]

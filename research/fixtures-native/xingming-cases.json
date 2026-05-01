@@ -1,0 +1,297 @@
+[
+  {
+    "id": "xingming-001-zhang-san",
+    "tag": [
+      "common-2-char"
+    ],
+    "input": {
+      "fullName": "张三",
+      "gender": "male"
+    },
+    "expected": {
+      "name": "张三",
+      "chars": [
+        "张",
+        "三"
+      ],
+      "strokes": [
+        11,
+        3
+      ],
+      "totalStrokes": 14,
+      "canCompute": true
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "xingming-002-li-lei",
+    "tag": [
+      "common-2-char"
+    ],
+    "input": {
+      "fullName": "李雷",
+      "gender": "male"
+    },
+    "expected": {
+      "name": "李雷",
+      "chars": [
+        "李",
+        "雷"
+      ],
+      "strokes": [
+        7,
+        13
+      ],
+      "totalStrokes": 20,
+      "canCompute": true
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "xingming-003-han-meimei",
+    "tag": [
+      "common-3-char"
+    ],
+    "input": {
+      "fullName": "韩梅梅",
+      "gender": "female"
+    },
+    "expected": {
+      "name": "韩梅梅",
+      "chars": [
+        "韩",
+        "梅",
+        "梅"
+      ],
+      "strokes": [
+        17,
+        11,
+        11
+      ],
+      "totalStrokes": 39,
+      "canCompute": true
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "xingming-004-wang-ermazi",
+    "tag": [
+      "common-4-char"
+    ],
+    "input": {
+      "fullName": "王二麻子",
+      "gender": "male"
+    },
+    "expected": {
+      "name": "王二麻子",
+      "chars": [
+        "王",
+        "二",
+        "麻",
+        "子"
+      ],
+      "strokes": [
+        4,
+        2,
+        11,
+        3
+      ],
+      "totalStrokes": 20,
+      "canCompute": true
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "xingming-005-ouyang-feng",
+    "tag": [
+      "compound-surname"
+    ],
+    "input": {
+      "fullName": "欧阳锋",
+      "gender": "male"
+    },
+    "expected": {
+      "name": "欧阳锋",
+      "chars": [
+        "欧",
+        "阳",
+        "锋"
+      ],
+      "strokes": [
+        15,
+        17,
+        15
+      ],
+      "totalStrokes": 47,
+      "canCompute": true
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "xingming-006-zhuge-liang",
+    "tag": [
+      "compound-surname"
+    ],
+    "input": {
+      "fullName": "诸葛亮",
+      "gender": "male"
+    },
+    "expected": {
+      "name": "诸葛亮",
+      "chars": [
+        "诸",
+        "葛",
+        "亮"
+      ],
+      "strokes": [
+        16,
+        15,
+        9
+      ],
+      "totalStrokes": 40,
+      "canCompute": true
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "xingming-007-rare-char",
+    "tag": [
+      "rare-char"
+    ],
+    "input": {
+      "fullName": "李龘",
+      "gender": "male"
+    },
+    "expected": {
+      "name": "李龘",
+      "chars": [
+        "李",
+        "龘"
+      ],
+      "strokes": [
+        7,
+        48
+      ],
+      "totalStrokes": 55,
+      "canCompute": true
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "xingming-008-traditional",
+    "tag": [
+      "traditional"
+    ],
+    "input": {
+      "fullName": "陳建華",
+      "gender": "male"
+    },
+    "expected": {
+      "name": "陳建華",
+      "chars": [
+        "陳",
+        "建",
+        "華"
+      ],
+      "strokes": [
+        16,
+        9,
+        14
+      ],
+      "totalStrokes": 39,
+      "canCompute": true
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "xingming-009-traditional-vs-simplified",
+    "tag": [
+      "t-vs-s"
+    ],
+    "input": {
+      "fullName": "陈建华",
+      "gender": "male"
+    },
+    "expected": {
+      "name": "陈建华",
+      "chars": [
+        "陈",
+        "建",
+        "华"
+      ],
+      "strokes": [
+        16,
+        9,
+        null
+      ],
+      "totalStrokes": 25,
+      "canCompute": false
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "xingming-010-female-elegant",
+    "tag": [
+      "female"
+    ],
+    "input": {
+      "fullName": "林婉清",
+      "gender": "female"
+    },
+    "expected": {
+      "name": "林婉清",
+      "chars": [
+        "林",
+        "婉",
+        "清"
+      ],
+      "strokes": [
+        8,
+        11,
+        12
+      ],
+      "totalStrokes": 31,
+      "canCompute": true
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "xingming-011-strokes-coverage-1000",
+    "tag": [
+      "data-check"
+    ],
+    "input": {
+      "checkStrokesCoverage": true
+    },
+    "expected": {
+      "coverageStatus": "partial",
+      "sampleStrokesCount": 24
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "xingming-012-numerology-81-completeness",
+    "tag": [
+      "data-check"
+    ],
+    "input": {
+      "checkNumerology81": true
+    },
+    "expected": {
+      "numerology81Coverage": "需要后端断言"
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  }
+]

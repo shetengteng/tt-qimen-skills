@@ -1,0 +1,62 @@
+[
+  {
+    "id": "chenggu-001-1990-male",
+    "tag": ["common"],
+    "input": { "calendar": "lunar", "year": 1990, "month": 4, "day": 27, "hour": 12, "minute": 0, "gender": "male" }
+  },
+  {
+    "id": "chenggu-002-1985-female",
+    "tag": ["common"],
+    "input": { "calendar": "solar", "year": 1985, "month": 9, "day": 12, "hour": 14, "minute": 30, "gender": "female" }
+  },
+  {
+    "id": "chenggu-003-1976-male-leap",
+    "tag": ["leap-month"],
+    "input": { "calendar": "lunar", "year": 1976, "month": 8, "day": 12, "hour": 8, "minute": 15, "gender": "male" }
+  },
+  {
+    "id": "chenggu-004-1965-female",
+    "tag": ["common"],
+    "input": { "calendar": "lunar", "year": 1965, "month": 6, "day": 5, "hour": 16, "minute": 0, "gender": "female" }
+  },
+  {
+    "id": "chenggu-005-2000-male-noon",
+    "tag": ["common"],
+    "input": { "calendar": "solar", "year": 2000, "month": 6, "day": 15, "hour": 12, "minute": 0, "gender": "male" }
+  },
+  {
+    "id": "chenggu-006-2024-female",
+    "tag": ["recent"],
+    "input": { "calendar": "solar", "year": 2024, "month": 1, "day": 15, "hour": 10, "minute": 0, "gender": "female" }
+  },
+  {
+    "id": "chenggu-007-zishi-late",
+    "tag": ["zishi-edge"],
+    "input": { "calendar": "solar", "year": 2000, "month": 6, "day": 15, "hour": 23, "minute": 30, "gender": "male" }
+  },
+  {
+    "id": "chenggu-008-zishi-early",
+    "tag": ["zishi-edge"],
+    "input": { "calendar": "solar", "year": 2000, "month": 6, "day": 16, "hour": 0, "minute": 30, "gender": "male" }
+  },
+  {
+    "id": "chenggu-009-yinshi",
+    "tag": ["hour-edge"],
+    "input": { "calendar": "solar", "year": 1985, "month": 7, "day": 7, "hour": 3, "minute": 0, "gender": "male" }
+  },
+  {
+    "id": "chenggu-010-1900-historic",
+    "tag": ["historic"],
+    "input": { "calendar": "solar", "year": 1900, "month": 1, "day": 1, "hour": 12, "minute": 0, "gender": "male" }
+  },
+  {
+    "id": "chenggu-011-2050-future",
+    "tag": ["future"],
+    "input": { "calendar": "solar", "year": 2050, "month": 12, "day": 31, "hour": 23, "minute": 59, "gender": "female" }
+  },
+  {
+    "id": "chenggu-012-2023-leap-second",
+    "tag": ["leap-month"],
+    "input": { "calendar": "lunar", "year": 2023, "month": 2, "day": 15, "hour": 11, "minute": 0, "gender": "male" }
+  }
+]

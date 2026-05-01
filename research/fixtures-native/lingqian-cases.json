@@ -1,0 +1,145 @@
+[
+  {
+    "id": "lingqian-001-seed-1",
+    "tag": [
+      "seed"
+    ],
+    "input": {
+      "seed": 1
+    },
+    "expected": {
+      "signId": 52
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "lingqian-002-seed-2",
+    "tag": [
+      "seed"
+    ],
+    "input": {
+      "seed": 2
+    },
+    "expected": {
+      "signId": 3
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "lingqian-003-seed-50",
+    "tag": [
+      "seed"
+    ],
+    "input": {
+      "seed": 50
+    },
+    "expected": {
+      "signId": 70
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "lingqian-004-seed-99",
+    "tag": [
+      "seed"
+    ],
+    "input": {
+      "seed": 99
+    },
+    "expected": {
+      "signId": 88
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "lingqian-005-seed-100",
+    "tag": [
+      "seed"
+    ],
+    "input": {
+      "seed": 100
+    },
+    "expected": {
+      "signId": 39
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "lingqian-006-seed-7",
+    "tag": [
+      "seed"
+    ],
+    "input": {
+      "seed": 7
+    },
+    "expected": {
+      "signId": 60
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "lingqian-007-seed-23",
+    "tag": [
+      "seed"
+    ],
+    "input": {
+      "seed": 23
+    },
+    "expected": {
+      "signId": 82
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "lingqian-008-seed-77",
+    "tag": [
+      "seed"
+    ],
+    "input": {
+      "seed": 77
+    },
+    "expected": {
+      "signId": 57
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "lingqian-009-data-completeness",
+    "tag": [
+      "data-check"
+    ],
+    "input": {
+      "checkAllData": true
+    },
+    "expected": {
+      "totalSigns": 100,
+      "schemaCheck": "pass"
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "lingqian-010-uniform-distribution",
+    "tag": [
+      "distribution"
+    ],
+    "input": {
+      "samples": 1000
+    },
+    "expected": {
+      "samples": 1000,
+      "expected": 10,
+      "maxDeviation": 2
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  }
+]

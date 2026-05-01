@@ -1,0 +1,1528 @@
+[
+  {
+    "id": "bazi-001-1990-male-beijing",
+    "tag": [
+      "common"
+    ],
+    "input": {
+      "calendar": "lunar",
+      "year": 1990,
+      "month": 4,
+      "day": 27,
+      "hour": 12,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "pillars": {
+        "year": "庚午",
+        "month": "辛巳",
+        "day": "丙戌",
+        "hour": "甲午"
+      },
+      "dayMaster": {
+        "stem": "丙",
+        "element": "火",
+        "yinYang": "阳"
+      },
+      "childLimit": {
+        "yearCount": 5,
+        "monthCount": 3
+      },
+      "decades": [
+        {
+          "ageStart": 6,
+          "ganzhi": "壬午"
+        },
+        {
+          "ageStart": 16,
+          "ganzhi": "癸未"
+        },
+        {
+          "ageStart": 26,
+          "ganzhi": "甲申"
+        },
+        {
+          "ageStart": 36,
+          "ganzhi": "乙酉"
+        },
+        {
+          "ageStart": 46,
+          "ganzhi": "丙戌"
+        },
+        {
+          "ageStart": 56,
+          "ganzhi": "丁亥"
+        },
+        {
+          "ageStart": 66,
+          "ganzhi": "戊子"
+        },
+        {
+          "ageStart": 76,
+          "ganzhi": "己丑"
+        },
+        {
+          "ageStart": 86,
+          "ganzhi": "庚寅"
+        },
+        {
+          "ageStart": 96,
+          "ganzhi": "辛卯"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-002-1980-female-shanghai",
+    "tag": [
+      "common"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 1980,
+      "month": 8,
+      "day": 15,
+      "hour": 10,
+      "minute": 30,
+      "gender": "female"
+    },
+    "expected": {
+      "pillars": {
+        "year": "庚申",
+        "month": "甲申",
+        "day": "庚申",
+        "hour": "辛巳"
+      },
+      "dayMaster": {
+        "stem": "庚",
+        "element": "金",
+        "yinYang": "阳"
+      },
+      "childLimit": {
+        "yearCount": 2,
+        "monthCount": 6
+      },
+      "decades": [
+        {
+          "ageStart": 4,
+          "ganzhi": "癸未"
+        },
+        {
+          "ageStart": 14,
+          "ganzhi": "壬午"
+        },
+        {
+          "ageStart": 24,
+          "ganzhi": "辛巳"
+        },
+        {
+          "ageStart": 34,
+          "ganzhi": "庚辰"
+        },
+        {
+          "ageStart": 44,
+          "ganzhi": "己卯"
+        },
+        {
+          "ageStart": 54,
+          "ganzhi": "戊寅"
+        },
+        {
+          "ageStart": 64,
+          "ganzhi": "丁丑"
+        },
+        {
+          "ageStart": 74,
+          "ganzhi": "丙子"
+        },
+        {
+          "ageStart": 84,
+          "ganzhi": "乙亥"
+        },
+        {
+          "ageStart": 94,
+          "ganzhi": "甲戌"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-003-2000-male-leap-april",
+    "tag": [
+      "leap-month"
+    ],
+    "input": {
+      "calendar": "lunar",
+      "year": 2020,
+      "month": 4,
+      "day": 15,
+      "hour": 14,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "pillars": {
+        "year": "庚子",
+        "month": "辛巳",
+        "day": "庚戌",
+        "hour": "癸未"
+      },
+      "dayMaster": {
+        "stem": "庚",
+        "element": "金",
+        "yinYang": "阳"
+      },
+      "childLimit": {
+        "yearCount": 9,
+        "monthCount": 7
+      },
+      "decades": [
+        {
+          "ageStart": 11,
+          "ganzhi": "壬午"
+        },
+        {
+          "ageStart": 21,
+          "ganzhi": "癸未"
+        },
+        {
+          "ageStart": 31,
+          "ganzhi": "甲申"
+        },
+        {
+          "ageStart": 41,
+          "ganzhi": "乙酉"
+        },
+        {
+          "ageStart": 51,
+          "ganzhi": "丙戌"
+        },
+        {
+          "ageStart": 61,
+          "ganzhi": "丁亥"
+        },
+        {
+          "ageStart": 71,
+          "ganzhi": "戊子"
+        },
+        {
+          "ageStart": 81,
+          "ganzhi": "己丑"
+        },
+        {
+          "ageStart": 91,
+          "ganzhi": "庚寅"
+        },
+        {
+          "ageStart": 101,
+          "ganzhi": "辛卯"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-004-1976-female-leap-aug",
+    "tag": [
+      "leap-month"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 1976,
+      "month": 9,
+      "day": 12,
+      "hour": 8,
+      "minute": 15,
+      "gender": "female"
+    },
+    "expected": {
+      "pillars": {
+        "year": "丙辰",
+        "month": "丁酉",
+        "day": "丁卯",
+        "hour": "甲辰"
+      },
+      "dayMaster": {
+        "stem": "丁",
+        "element": "火",
+        "yinYang": "阴"
+      },
+      "childLimit": {
+        "yearCount": 1,
+        "monthCount": 5
+      },
+      "decades": [
+        {
+          "ageStart": 3,
+          "ganzhi": "丙申"
+        },
+        {
+          "ageStart": 13,
+          "ganzhi": "乙未"
+        },
+        {
+          "ageStart": 23,
+          "ganzhi": "甲午"
+        },
+        {
+          "ageStart": 33,
+          "ganzhi": "癸巳"
+        },
+        {
+          "ageStart": 43,
+          "ganzhi": "壬辰"
+        },
+        {
+          "ageStart": 53,
+          "ganzhi": "辛卯"
+        },
+        {
+          "ageStart": 63,
+          "ganzhi": "庚寅"
+        },
+        {
+          "ageStart": 73,
+          "ganzhi": "己丑"
+        },
+        {
+          "ageStart": 83,
+          "ganzhi": "戊子"
+        },
+        {
+          "ageStart": 93,
+          "ganzhi": "丁亥"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-005-2024-lichun-before",
+    "tag": [
+      "solar-term-edge"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 2024,
+      "month": 2,
+      "day": 4,
+      "hour": 16,
+      "minute": 25,
+      "gender": "male"
+    },
+    "expected": {
+      "pillars": {
+        "year": "癸卯",
+        "month": "乙丑",
+        "day": "戊戌",
+        "hour": "庚申"
+      },
+      "dayMaster": {
+        "stem": "戊",
+        "element": "土",
+        "yinYang": "阳"
+      },
+      "childLimit": {
+        "yearCount": 9,
+        "monthCount": 9
+      },
+      "decades": [
+        {
+          "ageStart": 10,
+          "ganzhi": "甲子"
+        },
+        {
+          "ageStart": 20,
+          "ganzhi": "癸亥"
+        },
+        {
+          "ageStart": 30,
+          "ganzhi": "壬戌"
+        },
+        {
+          "ageStart": 40,
+          "ganzhi": "辛酉"
+        },
+        {
+          "ageStart": 50,
+          "ganzhi": "庚申"
+        },
+        {
+          "ageStart": 60,
+          "ganzhi": "己未"
+        },
+        {
+          "ageStart": 70,
+          "ganzhi": "戊午"
+        },
+        {
+          "ageStart": 80,
+          "ganzhi": "丁巳"
+        },
+        {
+          "ageStart": 90,
+          "ganzhi": "丙辰"
+        },
+        {
+          "ageStart": 100,
+          "ganzhi": "乙卯"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-006-2024-lichun-after",
+    "tag": [
+      "solar-term-edge"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 2024,
+      "month": 2,
+      "day": 4,
+      "hour": 16,
+      "minute": 27,
+      "gender": "male"
+    },
+    "expected": {
+      "pillars": {
+        "year": "癸卯",
+        "month": "乙丑",
+        "day": "戊戌",
+        "hour": "庚申"
+      },
+      "dayMaster": {
+        "stem": "戊",
+        "element": "土",
+        "yinYang": "阳"
+      },
+      "childLimit": {
+        "yearCount": 9,
+        "monthCount": 9
+      },
+      "decades": [
+        {
+          "ageStart": 10,
+          "ganzhi": "甲子"
+        },
+        {
+          "ageStart": 20,
+          "ganzhi": "癸亥"
+        },
+        {
+          "ageStart": 30,
+          "ganzhi": "壬戌"
+        },
+        {
+          "ageStart": 40,
+          "ganzhi": "辛酉"
+        },
+        {
+          "ageStart": 50,
+          "ganzhi": "庚申"
+        },
+        {
+          "ageStart": 60,
+          "ganzhi": "己未"
+        },
+        {
+          "ageStart": 70,
+          "ganzhi": "戊午"
+        },
+        {
+          "ageStart": 80,
+          "ganzhi": "丁巳"
+        },
+        {
+          "ageStart": 90,
+          "ganzhi": "丙辰"
+        },
+        {
+          "ageStart": 100,
+          "ganzhi": "乙卯"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-007-zishi-late-2326",
+    "tag": [
+      "zishi-edge"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 2000,
+      "month": 6,
+      "day": 15,
+      "hour": 23,
+      "minute": 30,
+      "gender": "male"
+    },
+    "expected": {
+      "pillars": {
+        "year": "庚辰",
+        "month": "壬午",
+        "day": "乙巳",
+        "hour": "丙子"
+      },
+      "dayMaster": {
+        "stem": "乙",
+        "element": "木",
+        "yinYang": "阴"
+      },
+      "childLimit": {
+        "yearCount": 7,
+        "monthCount": 0
+      },
+      "decades": [
+        {
+          "ageStart": 8,
+          "ganzhi": "癸未"
+        },
+        {
+          "ageStart": 18,
+          "ganzhi": "甲申"
+        },
+        {
+          "ageStart": 28,
+          "ganzhi": "乙酉"
+        },
+        {
+          "ageStart": 38,
+          "ganzhi": "丙戌"
+        },
+        {
+          "ageStart": 48,
+          "ganzhi": "丁亥"
+        },
+        {
+          "ageStart": 58,
+          "ganzhi": "戊子"
+        },
+        {
+          "ageStart": 68,
+          "ganzhi": "己丑"
+        },
+        {
+          "ageStart": 78,
+          "ganzhi": "庚寅"
+        },
+        {
+          "ageStart": 88,
+          "ganzhi": "辛卯"
+        },
+        {
+          "ageStart": 98,
+          "ganzhi": "壬辰"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-008-zishi-early-0030",
+    "tag": [
+      "zishi-edge"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 2000,
+      "month": 6,
+      "day": 16,
+      "hour": 0,
+      "minute": 30,
+      "gender": "male"
+    },
+    "expected": {
+      "pillars": {
+        "year": "庚辰",
+        "month": "壬午",
+        "day": "乙巳",
+        "hour": "丙子"
+      },
+      "dayMaster": {
+        "stem": "乙",
+        "element": "木",
+        "yinYang": "阴"
+      },
+      "childLimit": {
+        "yearCount": 7,
+        "monthCount": 0
+      },
+      "decades": [
+        {
+          "ageStart": 8,
+          "ganzhi": "癸未"
+        },
+        {
+          "ageStart": 18,
+          "ganzhi": "甲申"
+        },
+        {
+          "ageStart": 28,
+          "ganzhi": "乙酉"
+        },
+        {
+          "ageStart": 38,
+          "ganzhi": "丙戌"
+        },
+        {
+          "ageStart": 48,
+          "ganzhi": "丁亥"
+        },
+        {
+          "ageStart": 58,
+          "ganzhi": "戊子"
+        },
+        {
+          "ageStart": 68,
+          "ganzhi": "己丑"
+        },
+        {
+          "ageStart": 78,
+          "ganzhi": "庚寅"
+        },
+        {
+          "ageStart": 88,
+          "ganzhi": "辛卯"
+        },
+        {
+          "ageStart": 98,
+          "ganzhi": "壬辰"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-009-1900-historic",
+    "tag": [
+      "historic"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 1900,
+      "month": 1,
+      "day": 1,
+      "hour": 12,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "pillars": {
+        "year": "己亥",
+        "month": "丙子",
+        "day": "甲戌",
+        "hour": "庚午"
+      },
+      "dayMaster": {
+        "stem": "甲",
+        "element": "木",
+        "yinYang": "阳"
+      },
+      "childLimit": {
+        "yearCount": 8,
+        "monthCount": 3
+      },
+      "decades": [
+        {
+          "ageStart": 9,
+          "ganzhi": "乙亥"
+        },
+        {
+          "ageStart": 19,
+          "ganzhi": "甲戌"
+        },
+        {
+          "ageStart": 29,
+          "ganzhi": "癸酉"
+        },
+        {
+          "ageStart": 39,
+          "ganzhi": "壬申"
+        },
+        {
+          "ageStart": 49,
+          "ganzhi": "辛未"
+        },
+        {
+          "ageStart": 59,
+          "ganzhi": "庚午"
+        },
+        {
+          "ageStart": 69,
+          "ganzhi": "己巳"
+        },
+        {
+          "ageStart": 79,
+          "ganzhi": "戊辰"
+        },
+        {
+          "ageStart": 89,
+          "ganzhi": "丁卯"
+        },
+        {
+          "ageStart": 99,
+          "ganzhi": "丙寅"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-010-2050-future",
+    "tag": [
+      "future"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 2050,
+      "month": 12,
+      "day": 31,
+      "hour": 23,
+      "minute": 59,
+      "gender": "female"
+    },
+    "expected": {
+      "pillars": {
+        "year": "庚午",
+        "month": "戊子",
+        "day": "丙戌",
+        "hour": "戊子"
+      },
+      "dayMaster": {
+        "stem": "丙",
+        "element": "火",
+        "yinYang": "阳"
+      },
+      "childLimit": {
+        "yearCount": 8,
+        "monthCount": 2
+      },
+      "decades": [
+        {
+          "ageStart": 10,
+          "ganzhi": "丁亥"
+        },
+        {
+          "ageStart": 20,
+          "ganzhi": "丙戌"
+        },
+        {
+          "ageStart": 30,
+          "ganzhi": "乙酉"
+        },
+        {
+          "ageStart": 40,
+          "ganzhi": "甲申"
+        },
+        {
+          "ageStart": 50,
+          "ganzhi": "癸未"
+        },
+        {
+          "ageStart": 60,
+          "ganzhi": "壬午"
+        },
+        {
+          "ageStart": 70,
+          "ganzhi": "辛巳"
+        },
+        {
+          "ageStart": 80,
+          "ganzhi": "庚辰"
+        },
+        {
+          "ageStart": 90,
+          "ganzhi": "己卯"
+        },
+        {
+          "ageStart": 100,
+          "ganzhi": "戊寅"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-011-urumqi-extreme-west",
+    "tag": [
+      "geo-edge"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 1990,
+      "month": 5,
+      "day": 20,
+      "hour": 18,
+      "minute": 0,
+      "gender": "female",
+      "longitude": 87.62,
+      "birthplace": "乌鲁木齐"
+    },
+    "expected": {
+      "pillars": {
+        "year": "庚午",
+        "month": "辛巳",
+        "day": "乙酉",
+        "hour": "甲申"
+      },
+      "dayMaster": {
+        "stem": "乙",
+        "element": "木",
+        "yinYang": "阴"
+      },
+      "childLimit": {
+        "yearCount": 4,
+        "monthCount": 10
+      },
+      "decades": [
+        {
+          "ageStart": 6,
+          "ganzhi": "庚辰"
+        },
+        {
+          "ageStart": 16,
+          "ganzhi": "己卯"
+        },
+        {
+          "ageStart": 26,
+          "ganzhi": "戊寅"
+        },
+        {
+          "ageStart": 36,
+          "ganzhi": "丁丑"
+        },
+        {
+          "ageStart": 46,
+          "ganzhi": "丙子"
+        },
+        {
+          "ageStart": 56,
+          "ganzhi": "乙亥"
+        },
+        {
+          "ageStart": 66,
+          "ganzhi": "甲戌"
+        },
+        {
+          "ageStart": 76,
+          "ganzhi": "癸酉"
+        },
+        {
+          "ageStart": 86,
+          "ganzhi": "壬申"
+        },
+        {
+          "ageStart": 96,
+          "ganzhi": "辛未"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-012-haerbin-extreme-east",
+    "tag": [
+      "geo-edge"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 1990,
+      "month": 5,
+      "day": 20,
+      "hour": 18,
+      "minute": 0,
+      "gender": "female",
+      "longitude": 126.65,
+      "birthplace": "哈尔滨"
+    },
+    "expected": {
+      "pillars": {
+        "year": "庚午",
+        "month": "辛巳",
+        "day": "乙酉",
+        "hour": "乙酉"
+      },
+      "dayMaster": {
+        "stem": "乙",
+        "element": "木",
+        "yinYang": "阴"
+      },
+      "childLimit": {
+        "yearCount": 4,
+        "monthCount": 10
+      },
+      "decades": [
+        {
+          "ageStart": 6,
+          "ganzhi": "庚辰"
+        },
+        {
+          "ageStart": 16,
+          "ganzhi": "己卯"
+        },
+        {
+          "ageStart": 26,
+          "ganzhi": "戊寅"
+        },
+        {
+          "ageStart": 36,
+          "ganzhi": "丁丑"
+        },
+        {
+          "ageStart": 46,
+          "ganzhi": "丙子"
+        },
+        {
+          "ageStart": 56,
+          "ganzhi": "乙亥"
+        },
+        {
+          "ageStart": 66,
+          "ganzhi": "甲戌"
+        },
+        {
+          "ageStart": 76,
+          "ganzhi": "癸酉"
+        },
+        {
+          "ageStart": 86,
+          "ganzhi": "壬申"
+        },
+        {
+          "ageStart": 96,
+          "ganzhi": "辛未"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-013-female-1995-spring",
+    "tag": [
+      "common",
+      "female"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 1995,
+      "month": 3,
+      "day": 21,
+      "hour": 6,
+      "minute": 0,
+      "gender": "female"
+    },
+    "expected": {
+      "pillars": {
+        "year": "乙亥",
+        "month": "己卯",
+        "day": "辛亥",
+        "hour": "辛卯"
+      },
+      "dayMaster": {
+        "stem": "辛",
+        "element": "金",
+        "yinYang": "阴"
+      },
+      "childLimit": {
+        "yearCount": 5,
+        "monthCount": 1
+      },
+      "decades": [
+        {
+          "ageStart": 6,
+          "ganzhi": "庚辰"
+        },
+        {
+          "ageStart": 16,
+          "ganzhi": "辛巳"
+        },
+        {
+          "ageStart": 26,
+          "ganzhi": "壬午"
+        },
+        {
+          "ageStart": 36,
+          "ganzhi": "癸未"
+        },
+        {
+          "ageStart": 46,
+          "ganzhi": "甲申"
+        },
+        {
+          "ageStart": 56,
+          "ganzhi": "乙酉"
+        },
+        {
+          "ageStart": 66,
+          "ganzhi": "丙戌"
+        },
+        {
+          "ageStart": 76,
+          "ganzhi": "丁亥"
+        },
+        {
+          "ageStart": 86,
+          "ganzhi": "戊子"
+        },
+        {
+          "ageStart": 96,
+          "ganzhi": "己丑"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-014-male-1965-summer",
+    "tag": [
+      "common",
+      "male"
+    ],
+    "input": {
+      "calendar": "lunar",
+      "year": 1965,
+      "month": 6,
+      "day": 5,
+      "hour": 16,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "pillars": {
+        "year": "乙巳",
+        "month": "壬午",
+        "day": "戊午",
+        "hour": "庚申"
+      },
+      "dayMaster": {
+        "stem": "戊",
+        "element": "土",
+        "yinYang": "阳"
+      },
+      "childLimit": {
+        "yearCount": 9,
+        "monthCount": 1
+      },
+      "decades": [
+        {
+          "ageStart": 10,
+          "ganzhi": "辛巳"
+        },
+        {
+          "ageStart": 20,
+          "ganzhi": "庚辰"
+        },
+        {
+          "ageStart": 30,
+          "ganzhi": "己卯"
+        },
+        {
+          "ageStart": 40,
+          "ganzhi": "戊寅"
+        },
+        {
+          "ageStart": 50,
+          "ganzhi": "丁丑"
+        },
+        {
+          "ageStart": 60,
+          "ganzhi": "丙子"
+        },
+        {
+          "ageStart": 70,
+          "ganzhi": "乙亥"
+        },
+        {
+          "ageStart": 80,
+          "ganzhi": "甲戌"
+        },
+        {
+          "ageStart": 90,
+          "ganzhi": "癸酉"
+        },
+        {
+          "ageStart": 100,
+          "ganzhi": "壬申"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-015-female-2005-autumn",
+    "tag": [
+      "common"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 2005,
+      "month": 10,
+      "day": 8,
+      "hour": 9,
+      "minute": 45,
+      "gender": "female"
+    },
+    "expected": {
+      "pillars": {
+        "year": "乙酉",
+        "month": "乙酉",
+        "day": "乙丑",
+        "hour": "辛巳"
+      },
+      "dayMaster": {
+        "stem": "乙",
+        "element": "木",
+        "yinYang": "阴"
+      },
+      "childLimit": {
+        "yearCount": 0,
+        "monthCount": 0
+      },
+      "decades": [
+        {
+          "ageStart": 1,
+          "ganzhi": "丙戌"
+        },
+        {
+          "ageStart": 11,
+          "ganzhi": "丁亥"
+        },
+        {
+          "ageStart": 21,
+          "ganzhi": "戊子"
+        },
+        {
+          "ageStart": 31,
+          "ganzhi": "己丑"
+        },
+        {
+          "ageStart": 41,
+          "ganzhi": "庚寅"
+        },
+        {
+          "ageStart": 51,
+          "ganzhi": "辛卯"
+        },
+        {
+          "ageStart": 61,
+          "ganzhi": "壬辰"
+        },
+        {
+          "ageStart": 71,
+          "ganzhi": "癸巳"
+        },
+        {
+          "ageStart": 81,
+          "ganzhi": "甲午"
+        },
+        {
+          "ageStart": 91,
+          "ganzhi": "乙未"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-016-male-2010-winter",
+    "tag": [
+      "common"
+    ],
+    "input": {
+      "calendar": "lunar",
+      "year": 2010,
+      "month": 11,
+      "day": 22,
+      "hour": 22,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "pillars": {
+        "year": "庚寅",
+        "month": "戊子",
+        "day": "辛亥",
+        "hour": "己亥"
+      },
+      "dayMaster": {
+        "stem": "辛",
+        "element": "金",
+        "yinYang": "阴"
+      },
+      "childLimit": {
+        "yearCount": 3,
+        "monthCount": 0
+      },
+      "decades": [
+        {
+          "ageStart": 5,
+          "ganzhi": "己丑"
+        },
+        {
+          "ageStart": 15,
+          "ganzhi": "庚寅"
+        },
+        {
+          "ageStart": 25,
+          "ganzhi": "辛卯"
+        },
+        {
+          "ageStart": 35,
+          "ganzhi": "壬辰"
+        },
+        {
+          "ageStart": 45,
+          "ganzhi": "癸巳"
+        },
+        {
+          "ageStart": 55,
+          "ganzhi": "甲午"
+        },
+        {
+          "ageStart": 65,
+          "ganzhi": "乙未"
+        },
+        {
+          "ageStart": 75,
+          "ganzhi": "丙申"
+        },
+        {
+          "ageStart": 85,
+          "ganzhi": "丁酉"
+        },
+        {
+          "ageStart": 95,
+          "ganzhi": "戊戌"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-017-yinshi-3am",
+    "tag": [
+      "hour-edge"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 1985,
+      "month": 7,
+      "day": 7,
+      "hour": 3,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "pillars": {
+        "year": "乙丑",
+        "month": "壬午",
+        "day": "丁未",
+        "hour": "壬寅"
+      },
+      "dayMaster": {
+        "stem": "丁",
+        "element": "火",
+        "yinYang": "阴"
+      },
+      "childLimit": {
+        "yearCount": 10,
+        "monthCount": 4
+      },
+      "decades": [
+        {
+          "ageStart": 11,
+          "ganzhi": "辛巳"
+        },
+        {
+          "ageStart": 21,
+          "ganzhi": "庚辰"
+        },
+        {
+          "ageStart": 31,
+          "ganzhi": "己卯"
+        },
+        {
+          "ageStart": 41,
+          "ganzhi": "戊寅"
+        },
+        {
+          "ageStart": 51,
+          "ganzhi": "丁丑"
+        },
+        {
+          "ageStart": 61,
+          "ganzhi": "丙子"
+        },
+        {
+          "ageStart": 71,
+          "ganzhi": "乙亥"
+        },
+        {
+          "ageStart": 81,
+          "ganzhi": "甲戌"
+        },
+        {
+          "ageStart": 91,
+          "ganzhi": "癸酉"
+        },
+        {
+          "ageStart": 101,
+          "ganzhi": "壬申"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-018-noon",
+    "tag": [
+      "hour-common"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 1985,
+      "month": 7,
+      "day": 7,
+      "hour": 12,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "pillars": {
+        "year": "乙丑",
+        "month": "壬午",
+        "day": "丁未",
+        "hour": "丙午"
+      },
+      "dayMaster": {
+        "stem": "丁",
+        "element": "火",
+        "yinYang": "阴"
+      },
+      "childLimit": {
+        "yearCount": 10,
+        "monthCount": 5
+      },
+      "decades": [
+        {
+          "ageStart": 11,
+          "ganzhi": "辛巳"
+        },
+        {
+          "ageStart": 21,
+          "ganzhi": "庚辰"
+        },
+        {
+          "ageStart": 31,
+          "ganzhi": "己卯"
+        },
+        {
+          "ageStart": 41,
+          "ganzhi": "戊寅"
+        },
+        {
+          "ageStart": 51,
+          "ganzhi": "丁丑"
+        },
+        {
+          "ageStart": 61,
+          "ganzhi": "丙子"
+        },
+        {
+          "ageStart": 71,
+          "ganzhi": "乙亥"
+        },
+        {
+          "ageStart": 81,
+          "ganzhi": "甲戌"
+        },
+        {
+          "ageStart": 91,
+          "ganzhi": "癸酉"
+        },
+        {
+          "ageStart": 101,
+          "ganzhi": "壬申"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-019-female-leap-year-feb29",
+    "tag": [
+      "calendar-edge"
+    ],
+    "input": {
+      "calendar": "solar",
+      "year": 2000,
+      "month": 2,
+      "day": 29,
+      "hour": 14,
+      "minute": 0,
+      "gender": "female"
+    },
+    "expected": {
+      "pillars": {
+        "year": "庚辰",
+        "month": "戊寅",
+        "day": "丁巳",
+        "hour": "丁未"
+      },
+      "dayMaster": {
+        "stem": "丁",
+        "element": "火",
+        "yinYang": "阴"
+      },
+      "childLimit": {
+        "yearCount": 8,
+        "monthCount": 2
+      },
+      "decades": [
+        {
+          "ageStart": 9,
+          "ganzhi": "丁丑"
+        },
+        {
+          "ageStart": 19,
+          "ganzhi": "丙子"
+        },
+        {
+          "ageStart": 29,
+          "ganzhi": "乙亥"
+        },
+        {
+          "ageStart": 39,
+          "ganzhi": "甲戌"
+        },
+        {
+          "ageStart": 49,
+          "ganzhi": "癸酉"
+        },
+        {
+          "ageStart": 59,
+          "ganzhi": "壬申"
+        },
+        {
+          "ageStart": 69,
+          "ganzhi": "辛未"
+        },
+        {
+          "ageStart": 79,
+          "ganzhi": "庚午"
+        },
+        {
+          "ageStart": 89,
+          "ganzhi": "己巳"
+        },
+        {
+          "ageStart": 99,
+          "ganzhi": "戊辰"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  },
+  {
+    "id": "bazi-020-lunar-leap-2023",
+    "tag": [
+      "leap-month"
+    ],
+    "input": {
+      "calendar": "lunar",
+      "year": 2023,
+      "month": 2,
+      "day": 15,
+      "hour": 11,
+      "minute": 0,
+      "gender": "male"
+    },
+    "expected": {
+      "pillars": {
+        "year": "癸卯",
+        "month": "乙卯",
+        "day": "癸亥",
+        "hour": "戊午"
+      },
+      "dayMaster": {
+        "stem": "癸",
+        "element": "水",
+        "yinYang": "阴"
+      },
+      "childLimit": {
+        "yearCount": 0,
+        "monthCount": 1
+      },
+      "decades": [
+        {
+          "ageStart": 1,
+          "ganzhi": "甲寅"
+        },
+        {
+          "ageStart": 11,
+          "ganzhi": "癸丑"
+        },
+        {
+          "ageStart": 21,
+          "ganzhi": "壬子"
+        },
+        {
+          "ageStart": 31,
+          "ganzhi": "辛亥"
+        },
+        {
+          "ageStart": 41,
+          "ganzhi": "庚戌"
+        },
+        {
+          "ageStart": 51,
+          "ganzhi": "己酉"
+        },
+        {
+          "ageStart": 61,
+          "ganzhi": "戊申"
+        },
+        {
+          "ageStart": 71,
+          "ganzhi": "丁未"
+        },
+        {
+          "ageStart": 81,
+          "ganzhi": "丙午"
+        },
+        {
+          "ageStart": 91,
+          "ganzhi": "乙巳"
+        }
+      ]
+    },
+    "source": "native@2026-04-30",
+    "exportedAt": "2026-04-30T14:52:41.031Z"
+  }
+]
